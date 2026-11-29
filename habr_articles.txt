@@ -1,3 +1,5 @@
+2026-11-29 04:35 | Вышел digiKam 9.2.0 | https://habr.com/ru/articles/1113592/
+2026-11-29 04:00 | Открытый проект App Store Compliance Playbook помогает решать проблемы при заливке приложений в App Store и Google Play | https://habr.com/ru/articles/1113514/
 2026-11-29 03:42 | Модель уровня Qwen 27B, но быстрее в 4 раза: почему все тестируют Inkling 2 Mini | https://habr.com/ru/companies/gptunnel/articles/1113662/
 2026-11-29 03:33 | Мир глазами цыплёнка. Часть вторая, про поле зрения и восприятие пространства | https://habr.com/ru/articles/1113660/
 2026-11-29 03:21 | Выпуск Wine 11.23 | https://habr.com/ru/articles/1113480/
