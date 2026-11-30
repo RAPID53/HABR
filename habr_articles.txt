@@ -1,3 +1,11 @@
+2026-11-30 16:41 | Доля в стартапе — это развод? | https://habr.com/ru/articles/1114176/
+2026-11-30 16:40 | Kodacode 2.0: новый интерфейс, плагины и маркетплейс навыков | https://habr.com/ru/companies/koda/articles/1114174/
+2026-11-30 16:19 | Как я построил в игре живую экономику России, в которой нужно за 30 лет попасть в десятку крупнейших компаний | https://habr.com/ru/articles/1114172/
+2026-11-30 16:18 | Amazon представила набор из трёх офисных приложений, чтобы составить конкуренцию Microsoft и Google | https://habr.com/ru/articles/1114170/
+2026-11-30 16:13 | Заблокировали Claude? Переносим Claude Code на модели ChatGPT по подписке | https://habr.com/ru/articles/1114168/
+2026-11-30 16:04 | OpenAI-совместимый API: что проверить кроме base_url | https://habr.com/ru/companies/bothub/articles/1114166/
+2026-11-30 15:56 | Расправь его, если сможешь: нормализация изображений документов | https://habr.com/ru/companies/smartengines/articles/1114162/
+2026-11-30 15:47 | Как Florete Edge Mesh расширяет покрытие LTE с помощью ad hoc Wi-Fi | https://habr.com/ru/articles/1114158/
 2026-11-30 15:44 | Поиск работы в IT как системный стартап: спринт #3 | https://habr.com/ru/articles/1114152/
 2026-11-30 15:40 | ТОП-5 ИБ‑событий недели по версии Jet CSIRT | https://habr.com/ru/companies/jetinfosystems/articles/1114150/
 2026-11-30 15:40 | Создана экспертная группа криптографов для реагирования на возможные взломы криптосистем | https://habr.com/ru/articles/1114148/
