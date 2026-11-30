@@ -1,3 +1,5 @@
+2026-11-30 04:26 | [Перевод] Дампы памяти вместо исходников: мы с братом добавили кооператив в DOS-версию Wing Commander | https://habr.com/ru/articles/1113842/
+2026-11-30 04:06 | DevOps-гараж Meetup: 9 декабря, онлайн | https://habr.com/ru/companies/docdoc/articles/1113144/
 2026-11-30 03:31 | Кооперативный текстовый редактор для онлайн-обучения, или тестируем Gemini 4 Neon | https://habr.com/ru/articles/1113836/
 2026-11-30 02:09 | Представлен проект Windows Launcher for Android — лаунчер для Android 11+ в стиле Windows | https://habr.com/ru/articles/1113722/
 2026-11-30 00:11 | Вы видите здесь тетраэдр? А он есть | https://habr.com/ru/articles/1113834/
