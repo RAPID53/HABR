@@ -1,3 +1,16 @@
+2026-11-30 15:44 | Поиск работы в IT как системный стартап: спринт #3 | https://habr.com/ru/articles/1114152/
+2026-11-30 15:40 | ТОП-5 ИБ‑событий недели по версии Jet CSIRT | https://habr.com/ru/companies/jetinfosystems/articles/1114150/
+2026-11-30 15:40 | Создана экспертная группа криптографов для реагирования на возможные взломы криптосистем | https://habr.com/ru/articles/1114148/
+2026-11-30 15:33 | Убийца vGPU. Andromeda rGPU — удалённый рендер 3D игр и CAD | https://habr.com/ru/articles/1114140/
+2026-11-30 15:30 | От детского «А так можно?..» до промышленного софта: как работают ИТ‑специалисты «Росатома» | https://habr.com/ru/specials/1113332/
+2026-11-30 15:29 | Harness engineering: почему одна и та же модель в разной обвязке решает задачи с разницей в десятки процентов | https://habr.com/ru/companies/speshu_ai/articles/1114144/
+2026-11-30 15:22 | Минтранс утвердил новые ПДД для СИМ: курьерам запретят выезжать на тротуары, пользователям — кататься вдвоём | https://habr.com/ru/articles/1114142/
+2026-11-30 15:15 | Почему ИИ ошибается в KPI‑отчетах: как проверить происхождение каждого показателя с помощью Python | https://habr.com/ru/companies/otus/articles/1101916/
+2026-11-30 15:13 | MAGI-2 против Seedance 2.5 и Kling 4.0 на тех же промптах: что показал мой тест | https://habr.com/ru/companies/syntx_ai/articles/1114066/
+2026-11-30 15:05 | Долг в несколько миллионов рублей: микросаасы не помогали, а вывезла школа Data Science | https://habr.com/ru/articles/1114130/
+2026-11-30 14:56 | [Перевод] Мой монитор снизил скорость скачивания из Интернета на 75% | https://habr.com/ru/articles/1113812/
+2026-11-30 14:54 | Что сотрудники загружают во внешние сервисы для работы с PDF: исследование Content AI | https://habr.com/ru/companies/contentai/articles/1114110/
+2026-11-30 14:45 | Security Week 2649: борьба с предустановленным вредоносным ПО на Android-устройствах | https://habr.com/ru/companies/kaspersky/articles/1114026/
 2026-11-30 14:06 | JavaScript отправил сообщение, а Swift его не получил: разбираемся с Safari Web Extension на iOS | https://habr.com/ru/articles/1114106/
 2026-11-30 14:01 | Настраиваем visual regression через Storybook и Playwright | https://habr.com/ru/companies/cloud_ru/articles/1113978/
 2026-11-30 13:47 | Apache Camel на C#: нужен ли такой? Я сделал открытый аналог | https://habr.com/ru/articles/1114098/
