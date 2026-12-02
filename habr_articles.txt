@@ -1,3 +1,42 @@
+2026-12-02 07:49 | Как понравиться ИИ: 3 мифа о поиске работы и 6 реальных советов | https://habr.com/ru/companies/mango_telecom/articles/1114594/
+2026-12-02 07:44 | Знакомство с командой стрима Видео | https://habr.com/ru/companies/ivi/articles/1114880/
+2026-12-02 07:42 | Kandinsky Video SR: как мы повышаем разрешение видео до Full HD | https://habr.com/ru/companies/sberbank/articles/1112666/
+2026-12-02 07:33 | Шестой инструмент: SSL/CSR-декодер в браузере — и грабли, которые он вытащил наружу | https://habr.com/ru/articles/1114876/
+2026-12-02 07:27 | ГОСТ-подпись из Flutter-приложения: как подружить КриптоПро, Рутокен NFC и нативный код | https://habr.com/ru/companies/amiga_ru/articles/1114874/
+2026-12-02 07:23 | Готовый экран за 30 минут, или Как заставить Claude верстать страницы точно по макету Figma | https://habr.com/ru/companies/dalee_group/articles/1111842/
+2026-12-02 07:22 | Дешевый промышленный L2-коммутатор на Linux, быть или не быть (быть) | https://habr.com/ru/companies/meta-catalog/articles/1114868/
+2026-12-02 07:21 | Связь висит на честном слове и упавшей березе: история о том, почему физику не обманешь | https://habr.com/ru/companies/okdesk/articles/1114728/
+2026-12-02 07:17 | ИИ-хакатон «Креативное поколение» собрал 10 000 участников из всех регионов России | https://habr.com/ru/articles/1114640/
+2026-12-02 07:17 | Raspberry Pi переходит на ежедневные обновления сборок своей операционной системы | https://habr.com/ru/articles/1114866/
+2026-12-02 07:15 | Секретный рецепт крабсбургера: AES под особым соусом в RTL87xx | https://habr.com/ru/companies/pt/articles/1097392/
+2026-12-02 07:12 | Обзор интеграционной платформы NEOMSA ESB | https://habr.com/ru/companies/w_code/articles/1114864/
+2026-12-02 07:10 | Удобно, прозрачно, бесповоротно: анализируем цифровой рубль | https://habr.com/ru/articles/1114862/
+2026-12-02 07:02 | Свой агрегатор мессенджеров на Django без Celery: четыре недели и четыре грабли | https://habr.com/ru/articles/1114860/
+2026-12-02 07:02 | T-Decision-1 — открытые decision-модели от 0,8 до 27 млрд параметров | https://habr.com/ru/companies/tbank/articles/1114614/
+2026-12-02 07:01 | У нас так не пишут: как мы учили ИИ‑агентов писать код в проекте, где легаси копилось 12 лет | https://habr.com/ru/companies/yandex/articles/1114438/
+2026-12-02 07:00 | Журнал TIME назвал 10 лучших игр 2026 года | https://habr.com/ru/companies/ggsel/articles/1114782/
+2026-12-02 07:00 | Kandinsky World Model 1.5: Управление сгенерированным автомобилем на реальных улицах и сложные сценарии | https://habr.com/ru/companies/sberbank/articles/1110862/
+2026-12-02 07:00 | DeepSeek Harness: установка на Windows, macOS и Linux, подключение моделей и расход токенов | https://habr.com/ru/articles/1114310/
+2026-12-02 07:00 | Агент для кода без Cursor и без аккаунта Anthropic: что работает из России в конце 2026 | https://habr.com/ru/articles/1111498/
+2026-12-02 06:50 | Как вернуть проверку русской грамматики в Firefox: локальный LanguageTool и расширение с открытым кодом | https://habr.com/ru/articles/1114858/
+2026-12-02 06:45 | Кампания React2Keys: более 50 000 украденных секретов с сайтов на Next.js через прошлогоднюю React2Shell | https://habr.com/ru/companies/codescoring/articles/1114854/
+2026-12-02 06:45 | 0 вхождений custom-theme в ядре против 9 в плагине: что посчитал греп | https://habr.com/ru/articles/1114794/
+2026-12-02 06:43 | Почему гибкие подходы не дают ожидаемой скорости. Серия 3. «Лёд для ИТ, рыба для бизнеса» | https://habr.com/ru/companies/T1Holding/articles/1114410/
+2026-12-02 06:38 | ИИ-агент ослабляет 20% старых тестов: что даёт храповик в дополнение к гейту PDLC | https://habr.com/ru/articles/1114748/
+2026-12-02 06:37 | Налоговый мониторинг: как GRC-платформа помогает его сохранить в 2026 | https://habr.com/ru/companies/raft/articles/1114852/
+2026-12-02 06:37 | Что такое цифровой суверенитет и почему хостинг в Германии или Нидерландах это политика, а не только скорость | https://habr.com/ru/companies/hostes/articles/1114850/
+2026-12-02 06:36 | Как запретить macOS переключать микрофон: разбор Core Audio и маленькая утилита | https://habr.com/ru/articles/1114848/
+2026-12-02 06:32 | HurriCache как координатор состояний. Часть 1: атомарные счётчики и идемпотентность | https://habr.com/ru/articles/1114382/
+2026-12-02 06:32 | Из AppStore удалили «Вкусняшку» — обновлённое приложение VK, которое маскировалось под соцсеть для владельцев собак | https://habr.com/ru/articles/1114846/
+2026-12-02 06:30 | Metacritic начал чистку ревью-бомбинга у GTA 6 и ремейка Ocarina of Time | https://habr.com/ru/companies/ggsel/articles/1114778/
+2026-12-02 06:27 | Свой Tinkercad + 3D-Scratch + симулятор Arduino без интернета: как я собрал открытую среду для обучения детей — NerpaCad | https://habr.com/ru/articles/1114844/
+2026-12-02 06:24 | История одного pet‑проекта, или как я MDM‑систему писал | https://habr.com/ru/articles/1114842/
+2026-12-02 06:19 | Пяти нейросетям в симуляции дали пистолет и поместили перед сложным моральным выбором | https://habr.com/ru/articles/1114840/
+2026-12-02 06:19 | Разработка на 1С в эпоху ИИ: итоги 2026 года и прогнозы на 2027 | https://habr.com/ru/companies/infostart/articles/1114834/
+2026-12-02 06:06 | От бизнес‑хотелок до архитектуры: что должен уметь современный аналитик | https://habr.com/ru/companies/otus/articles/1114464/
+2026-12-02 06:00 | Дженсен Хуанг призвал Конгресс США не ужесточать экспортные ограничения против Китая | https://habr.com/ru/companies/ggsel/articles/1114776/
+2026-12-02 06:00 | white-box или black-box: сколько стоит нагрузочное тестирование в токенах | https://habr.com/ru/articles/1114758/
+2026-12-02 05:55 | Разработчик портировал старые версии iOS на iPod nano с 64 МБ оперативной памяти | https://habr.com/ru/articles/1114838/
 2026-12-02 05:24 | Airsweep: диагностика домашней сети на чистом Python — ICMP через iphlpapi, трассировка MTR и Wi-Fi через WLAN API | https://habr.com/ru/articles/1114832/
 2026-12-02 05:22 | Мой агент вышел из терминала: теперь он может ВСЁ | https://habr.com/ru/articles/1114830/
 2026-12-02 05:16 | RamPlus: как я сделал так, чтобы Linux перестал зависать при нехватке памяти | https://habr.com/ru/articles/1114828/
