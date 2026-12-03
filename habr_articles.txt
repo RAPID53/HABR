@@ -1,3 +1,31 @@
+2026-12-03 13:59 | Бот отвечает по базе знаний, а суммы и ссылки за ним проверяет код | https://habr.com/ru/articles/1115596/
+2026-12-03 13:52 | От ML‑модели до AI‑агента: что нужно знать специалисту по искусственному интеллекту? | https://habr.com/ru/companies/otus/articles/1115350/
+2026-12-03 13:47 | Робособаки на работе: что нужно для автономной доставки и инспекции | https://habr.com/ru/companies/ru_mts/articles/1115490/
+2026-12-03 13:33 | Morphism AI, часть вторая: контрольный розыгрыш – 978 проверок на BI-отчет и один дефект, который видит только человек | https://habr.com/ru/companies/glowbyte/articles/1115592/
+2026-12-03 13:28 | [Перевод] Kotlin 2.5 глазами Java-разработчика | https://habr.com/ru/companies/spring_aio/articles/1115580/
+2026-12-03 13:23 | Онлайн-календари 2027: где планировать дела и за что придётся платить | https://habr.com/ru/companies/leadertask/articles/1115578/
+2026-12-03 13:21 | Лучшие локальные ИИ для бизнеса в России в 2027 году: обзор, сравнение, внедрение ИИ с помощью NVIDIA DGX Spark в России | https://habr.com/ru/companies/speshu_ai/articles/1115576/
+2026-12-03 13:20 | Как умное кольцо понимает, что вы уснули: движение, пульс и температура | https://habr.com/ru/articles/1115574/
+2026-12-03 13:07 | Оплаченное обещание: как игры перестали быть покупкой | https://habr.com/ru/articles/1115566/
+2026-12-03 13:06 | Как оплатить подписку в 2026 году | https://habr.com/ru/companies/raketa_pay/articles/1115564/
+2026-12-03 13:02 | Горе от email: как безобидная кибератака может стать проблемой в суде | https://habr.com/ru/companies/bastion/articles/1074936/
+2026-12-03 13:02 | На бомж-пакетах Tesla V100 в высшую лигу: IBM AC922. BMC | https://habr.com/ru/articles/1115562/
+2026-12-03 13:01 | LLM для всех, даром: мощи RTX 3080 хватит на 1,5T-модель — и чем это грозит ИИ-гигантам | https://habr.com/ru/companies/ruvds/articles/1115494/
+2026-12-03 13:01 | Как выбрать ИИ-задачу для пилота в среднем и крупном бизнесе | https://habr.com/ru/articles/1112116/
+2026-12-03 13:00 | Вывеска Cursor за 60 миллиардов? За что на самом деле заплатил Маск? | https://habr.com/ru/companies/hexlet/articles/1115122/
+2026-12-03 12:56 | RISC-V: Darling, let’s make it CLIC | https://habr.com/ru/companies/yadro/articles/1114626/
+2026-12-03 12:47 | pg_probackup в кластере: с какого узла копировать и как узнать, что копии есть | https://habr.com/ru/articles/1115554/
+2026-12-03 12:33 | Delta Lake без привязки к Databricks: Spark, Flink, Trino и delta-rs | https://habr.com/ru/companies/piter/articles/1115502/
+2026-12-03 12:18 | Быстрый Markdown viewer на Qt и С++ | https://habr.com/ru/articles/1113822/
+2026-12-03 12:16 | physis: Kubernetes без нод, который сам решает, на какой физике вычислять. Инфраструктура завтрашнего дня, часть 2 | https://habr.com/ru/companies/aenix/articles/1115542/
+2026-12-03 12:16 | DFIR в Windows: основы расследования и цифровые артефакты | https://habr.com/ru/companies/securityvison/articles/1115540/
+2026-12-03 12:07 | Linux вместо Android на SONOFF NSPanel Pro: как я окирпичил 86P и вернул её к жизни | https://habr.com/ru/articles/1115536/
+2026-12-03 12:04 | Что на самом деле лежит в _Document88: как мы расшифровали базу 1С для хранилища данных | https://habr.com/ru/articles/1115534/
+2026-12-03 12:03 | Почему ваш FLAC играет как MP3 или как добиться честного Bit-Perfect звука на Windows, Android и iPhone? | https://habr.com/ru/articles/1115532/
+2026-12-03 12:03 | Говорят, что внешний HDD нельзя трогать, пока он работает, но я трогаю. А что с SSD? | https://habr.com/ru/companies/x-com/articles/1115530/
+2026-12-03 12:00 | Дезагрегированный инференс в деле — NVIDIA и Cerebras объединяют GPU и пластинчатые чипы | https://habr.com/ru/companies/selectel/articles/1114906/
+2026-12-03 11:56 | Сетевые настройки | https://habr.com/ru/companies/spacevm/articles/1114954/
+2026-12-03 11:49 | Родители подали в суд на Google из-за Gemini в школе: школьники с чат-ботом хуже сдают экзамены | https://habr.com/ru/companies/syntx_ai/articles/1115408/
 2026-12-03 11:45 | Как продлить профессиональную жизнь: лонжевити для тех, кто работает головой | https://habr.com/ru/articles/1115526/
 2026-12-03 11:44 | OpenAI, Anthropic, Amazon, Apple, Cloudflare, Google, Microsoft и Oracle призвали перейти на постквантовую криптографию | https://habr.com/ru/articles/1115524/
 2026-12-03 11:42 | Как я трое суток вытаскивал RAID5 на QNAP: виртуальный массив в RAM, правка суперблоков руками и XOR на Python (часть 2) | https://habr.com/ru/articles/1115522/
