@@ -1,3 +1,6 @@
+2026-12-04 02:55 | Выпуск обновления DaVinci Resolve 21.2.1 | https://habr.com/ru/articles/1115348/
+2026-12-04 02:50 | Команда CocoaPods закрыла публикацию новых библиотек и версий в Trunk | https://habr.com/ru/articles/1115732/
+2026-12-04 02:45 | Как я использую нейросети, часть 3: два медиапроекта, учебная платформа, турнир и подкаст | https://habr.com/ru/companies/aenix/articles/1115730/
 2026-12-04 02:40 | Настройка GPU-server из графических ускорителей AMD MI50 | https://habr.com/ru/articles/1115728/
 2026-12-04 02:37 | В openSUSE объявили о решении закрыть хостинг кода code.opensuse.org | https://habr.com/ru/articles/1115548/
 2026-12-04 02:11 | IT просто ускорилось | https://habr.com/ru/articles/1115726/
