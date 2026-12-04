@@ -1,3 +1,13 @@
+2026-12-04 16:05 | Вайбкодинг против Rockstar: история неофициального порта GTA VI | https://habr.com/ru/companies/timeweb/articles/1115282/
+2026-12-04 16:02 | Учёные обнаружили скрытую нейронную цепь, которая повышает эффективность физических упражнений | https://habr.com/ru/articles/1116086/
+2026-12-04 15:57 | 27B в 6 ГБ. Что даёт Ternary Bonsai 2.5 на одной RTX 5090 | https://habr.com/ru/companies/gpugo/articles/1116084/
+2026-12-04 15:48 | Дублирование кода: когда его лучше оставить | https://habr.com/ru/companies/naumen/articles/1116080/
+2026-12-04 15:44 | Скачать локальный ИИ: Ollama, LM Studio, Jan или llama.cpp. Что выбрать компании в 2027 году для внедрения ИИ | https://habr.com/ru/companies/speshu_ai/articles/1116074/
+2026-12-04 15:41 | Адаптивная глубина прогонов в looped-трансформере Inkling 2 | https://habr.com/ru/articles/1116070/
+2026-12-04 15:32 | Как я подключил LLM к действиям приложения без управления DOM | https://habr.com/ru/articles/1116064/
+2026-12-04 15:25 | InfoWatch OCR повысит качество извлечения текста | https://habr.com/ru/companies/infowatch/articles/1116056/
+2026-12-04 15:22 | Как мне ответил автор GnuTLS и как мои bash-скрипты попали на официальный сайт ocserv | https://habr.com/ru/articles/1116050/
+2026-12-04 15:09 | Вредные советы: как создать худший на свете MCP-сервер | https://habr.com/ru/articles/1116046/
 2026-12-04 14:37 | Маркетинг заказной разработки — почему сильные команды проигрывают в продажах | https://habr.com/ru/articles/1116034/
 2026-12-04 14:33 | Мониторинг чистых помещений за 80 минут: от ТЗ до работающего демо | https://habr.com/ru/articles/1116032/
 2026-12-04 14:27 | Уроки Милинда | https://habr.com/ru/articles/1116028/
