@@ -1,3 +1,14 @@
+2026-12-04 10:15 | MyDGX на DGX Spark: запуск локальных моделей, контроль памяти и замеры скорости | https://habr.com/ru/companies/speshu_ai/articles/1115776/
+2026-12-04 09:58 | В Netflix разрешили ИИ на лайвкодинге, в Datalab платят 1000 долларов за проект: как меняется найм разработчиков | https://habr.com/ru/articles/1115844/
+2026-12-04 09:40 | Game File: выпуск игры на самом картридже Nintendo Switch 2 объёмом 64 ГБ обходится издателям в $17–20 за копию | https://habr.com/ru/articles/1115834/
+2026-12-04 09:34 | Как наследуются generated columns в PostgreSQL 18: STORED, VIRTUAL и разные выражения в разделах таблицы | https://habr.com/ru/companies/ppr/articles/1115784/
+2026-12-04 09:34 | Когда gfix бессилен, часть 2: fbrescue 1.0 на Go | https://habr.com/ru/articles/1115830/
+2026-12-04 09:28 | Аппаратный BPSK-модулятор GPS-сигнала на базе STM32 и балансного смесителя | https://habr.com/ru/companies/stc_spb/articles/1115826/
+2026-12-04 09:27 | Как команда AI-агентов решает 200 задач в месяц всего за $200, или как я создал AI-Factory | https://habr.com/ru/companies/relog_tms/articles/1115824/
+2026-12-04 09:24 | [Перевод] Теория жидкостей вступает в XXI век | https://habr.com/ru/companies/first/articles/1114430/
+2026-12-04 09:22 | СМИ: IT-ипотеку могут досрочно прекратить выдавать в России | https://habr.com/ru/articles/1115816/
+2026-12-04 09:18 | Разрушаемые стены в шутере: моя история | https://habr.com/ru/articles/1115820/
+2026-12-04 09:14 | На Хабре появился блок «Пульс» — замена новостей | https://habr.com/ru/articles/1115814/
 2026-12-04 09:06 | RuStore бесит | https://habr.com/ru/articles/1115812/
 2026-12-04 09:04 | ВВОД В СИСТЕМУ «УМНЫЙ ДОМ» МОДУЛЯ GSM. Часть 2 | https://habr.com/ru/articles/1115488/
 2026-12-04 09:03 | Таймаут при передаче тиража подрядчику. Как повторить запрос и не создать вторую партию | https://habr.com/ru/articles/1115810/
