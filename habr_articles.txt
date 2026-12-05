@@ -1,3 +1,11 @@
+2026-12-05 13:50 | Поймать шум | https://habr.com/ru/articles/1116318/
+2026-12-05 13:50 | Купить или написать самим: как ИИ поменял наш список подписок в GPTunneL | https://habr.com/ru/companies/gptunnel/articles/1116316/
+2026-12-05 13:15 | Ассистент, а не агент: как спроектировать предсказуемую LLM-систему | https://habr.com/ru/articles/1116310/
+2026-12-05 13:02 | [Перевод] Как ИИ меняет нашу работу в 2026 году: что выяснила Anthropic, изучив опыт 58 компаний | https://habr.com/ru/companies/otus/articles/1115682/
+2026-12-05 13:02 | Qwen4 — в кодеры, GigaChat4 — в авторы: как 43 задания распределили 12 GGUF-моделей по ролям в llama-runner | https://habr.com/ru/articles/1116306/
+2026-12-05 13:01 | Китайские аккумуляторы Camel и российские АКОМ. Часть 6: резервная ёмкость | https://habr.com/ru/companies/ruvds/articles/1100868/
+2026-12-05 13:00 | SAFe Coaches Handbook — Глава 6. Формирование Agile Release Train | https://habr.com/ru/articles/1115512/
+2026-12-05 12:43 | Cвой сервер и плагин для Obsidian: синхронизация, публикации, MCP для ИИ | https://habr.com/ru/articles/1116304/
 2026-12-05 12:31 | KEP-4080: из ядра Kubernetes наконец-то можно будет выкинуть контейнеры. Почему это хорошо и что с этим можно сделать | https://habr.com/ru/companies/aenix/articles/1116300/
 2026-12-05 12:24 | Марсианская инфраструктура все? Почему NASA рискует потерять связь с Красной планетой | https://habr.com/ru/companies/ru_mts/articles/1115938/
 2026-12-05 12:20 | Лимиты Claude, ChatGPT и Gemini: почему «иксы» подписок считают не то и на что потратить $200 | https://habr.com/ru/articles/1116290/
