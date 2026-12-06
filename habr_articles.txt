@@ -1,3 +1,8 @@
+2026-12-06 17:11 | Paramnesia: От простой рандомизации к проектированию игрового опыта | https://habr.com/ru/articles/1116618/
+2026-12-06 16:45 | Kimi K3 vs GLM 5.3 vs Qwen 3.8 Max: заставил их искать ошибки друг друга | https://habr.com/ru/articles/1116584/
+2026-12-06 16:38 | Как создается продукт. Небольшая история приложения на русском языке | https://habr.com/ru/articles/1116612/
+2026-12-06 16:36 | Тайны радиоактивных пустошей: жуткие открытия во вселенной Fallout | https://habr.com/ru/companies/ru_mts/articles/1115948/
+2026-12-06 16:24 | Разбираем, как видит LLM ответ от MCP | https://habr.com/ru/companies/bothub/articles/1116610/
 2026-12-06 16:12 | Как вычислить координаты по фоновому шуму | https://habr.com/ru/companies/globalsign/articles/1116606/
 2026-12-06 15:39 | Переводы на личную карту и ИНН под угрозой блока: как ЦБ и ФНС объединяют базы с января 2027 года | https://habr.com/ru/articles/1116602/
 2026-12-06 15:30 | Бесплатная платформа damn.academy выдаёт сертификаты, которые можно добавлять в профиль на LinkedIn | https://habr.com/ru/companies/aenix/articles/1116600/
