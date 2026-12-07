@@ -1,3 +1,28 @@
+2026-12-07 13:08 | Мы не строили агента: ИИ-ревью кода 1С как обычная CI-джоба | https://habr.com/ru/companies/ru_mts/articles/1115944/
+2026-12-07 13:04 | Фильтр Блума: Как спасти БД от «пустых» запросов? | https://habr.com/ru/articles/1116980/
+2026-12-07 13:02 | Краткий толковый словарь новояза | https://habr.com/ru/articles/1116978/
+2026-12-07 13:02 | Как придумать велосипед, или Как мы внедряли ИТ-процессы на заводе | https://habr.com/ru/articles/1116976/
+2026-12-07 13:01 | Как Dart заменил Python: анализ временных рядов на Flutter без сервера | https://habr.com/ru/articles/1116974/
+2026-12-07 13:01 | [Перевод] Мозг без чипов: как работает электромеханический пинбольный автомат | https://habr.com/ru/companies/ruvds/articles/1115696/
+2026-12-07 13:00 | Читая PMBOK 8. Guide. Section 2.6 Resources Performance Domain | https://habr.com/ru/articles/1116342/
+2026-12-07 12:58 | Что у советских гиков было вместо Википедии: Часть 1 | https://habr.com/ru/companies/studyai/articles/1116968/
+2026-12-07 12:57 | ИИ против ИИ в защите электронной почты | https://habr.com/ru/companies/garda/articles/1116966/
+2026-12-07 12:54 | Рынок меняется. А мы? | https://habr.com/ru/articles/1116962/
+2026-12-07 12:52 | Как устроен контейнерный ЦОД Cloud4U | https://habr.com/ru/companies/cloud4y/articles/1116960/
+2026-12-07 12:48 | Autovacuum работает, но ничего не чистит: кто держит xmin horizon и почему это может быть реплика | https://habr.com/ru/articles/1116954/
+2026-12-07 12:44 | [Перевод] Как химия превратилась в биологию: история, которая продолжает меняться | https://habr.com/ru/articles/1116952/
+2026-12-07 12:40 | ГК «Солар» получила две награды ComNews Awards 2026 за технологии киберзащиты бизнеса и ИИ | https://habr.com/ru/companies/solarsecurity/articles/1116950/
+2026-12-07 12:33 | Приглашаем на митап об управлении ИТ-производством в эпоху ИИ | https://habr.com/ru/companies/1cupis/articles/1116946/
+2026-12-07 12:31 | Все ненавидят ИИ | https://habr.com/ru/articles/1116944/
+2026-12-07 12:31 | ИИ для решения задач бизнеса: что реально умеют системы управления проектами | https://habr.com/ru/companies/shtab/articles/1116940/
+2026-12-07 12:30 | Как мы подключали Claude Code и Codex к своей платформе и проверяли, нужны ли им скиллы | https://habr.com/ru/companies/just_ai/articles/1116896/
+2026-12-07 12:24 | Как обучать проектных менеджеров, чтобы не вести проекты за них. Пошаговый план на 1-й квартал работы | https://habr.com/ru/companies/dalee_group/articles/1116894/
+2026-12-07 12:18 | REST API в «1С-Битрикс: Управление сайтом»: видишь суслика?.. А он есть | https://habr.com/ru/articles/1116938/
+2026-12-07 12:17 | Владельцы Adobe Acrobat 2020 столкнулись с проблемой с лицензиями | https://habr.com/ru/articles/1116906/
+2026-12-07 12:06 | Go-тетрис, который сбежал из терминала: переносим игру через TinyGo на микроконтроллер ESP32 | https://habr.com/ru/companies/yadro/articles/1115932/
+2026-12-07 12:05 | 100 % CPU. Поднял ядро Linux 2012 года и повторил секунду, которая уронила Reddit | https://habr.com/ru/companies/timeweb/articles/1112196/
+2026-12-07 11:57 | Аукцион GameStop по продаже архива Game Informer на eBay достиг лимита в $100 млн | https://habr.com/ru/articles/1116902/
+2026-12-07 11:56 | Сам себе разработчик: как аналитику собрать полезный инструмент с помощью ИИ | https://habr.com/ru/companies/avito/articles/1115956/
 2026-12-07 11:54 | Недельный геймдев: #304 — 6 декабря, 2026 | https://habr.com/ru/articles/1116916/
 2026-12-07 11:52 | [Перевод] Gang scheduling и размещение с учётом топологии в Kubernetes: как проверить Kueue и Coscheduling для обучения ИИ | https://habr.com/ru/companies/vktech/articles/1116882/
 2026-12-07 11:37 | В каталоге Snap Store массово публикуют шаблонные ИИ‑приложения | https://habr.com/ru/articles/1116900/
