@@ -1,3 +1,21 @@
+2026-12-07 15:40 | Claude за 18 минут нашёл неисправный подшипник по 2-минутной записи звука машины: как это работает и где ошибётся | https://habr.com/ru/companies/syntx_ai/articles/1116998/
+2026-12-07 15:35 | Как работает протокол A2A в контексте ИИ-агентов | https://habr.com/ru/companies/bothub/articles/1117054/
+2026-12-07 15:23 | Как наш DSL помог нам написать больше 800 UI-тестов для Android с AI-агентами | https://habr.com/ru/companies/uzum/articles/1094380/
+2026-12-07 15:22 | Полная Qwen3.8-Flash-Next на 32 ГБ ОЗУ и 16 ГБ VRAM: форк Strata ускорил префилл в 7,6 раза, а декод — в 4-5,5 раза | https://habr.com/ru/articles/1117050/
+2026-12-07 15:21 | Навайбкодил себе Android плеер мечты | https://habr.com/ru/articles/1116908/
+2026-12-07 15:18 | VK Tech представил конструктор бизнес-процессов на платформе VK HR Tek | https://habr.com/ru/companies/vktech/articles/1117046/
+2026-12-07 15:14 | Как провести бенчмарк, чтобы все поверили в супер-пупер новую сильную модель, которую человечество не видело раньше? | https://habr.com/ru/articles/1117044/
+2026-12-07 15:08 | Ноябрь в SSP SOFT: проекты, команда и внутренние инициативы | https://habr.com/ru/companies/ssp-soft/articles/1117042/
+2026-12-07 15:04 | Ошибки интервальных ограничений в PostgreSQL: делаем защиту от двойного бронирования | https://habr.com/ru/articles/1117030/
+2026-12-07 15:04 | Обзор Hisense 65UR9S: с RGB MiniLED ярче, сочнее, лучше? | https://habr.com/ru/companies/hisense_tv/articles/1117040/
+2026-12-07 15:00 | Вышла Qwen4-35B-A3B. Шустрая модель с миллионным контекстом доступна в Token Factory | https://habr.com/ru/companies/selectel/articles/1117034/
+2026-12-07 14:57 | Подвели итоги отбора научного трека Акселератора Газпромбанк.Тех 2026 | https://habr.com/ru/companies/gazprombank/articles/1117038/
+2026-12-07 14:56 | NVIDIA RTX Spark: зачем NVIDIA сделала ноутбуки на Arm и что они дают локальному ИИ | https://habr.com/ru/companies/speshu_ai/articles/1117036/
+2026-12-07 14:55 | Путь самурая с зубочисткой и UART: как я ставил Linux на бюджетную TV-приставку ради звука по сети | https://habr.com/ru/articles/1117032/
+2026-12-07 14:47 | Аудитор телеметрии и утечек геолокации Windows 10/11 без зависимостей (Node.js + PowerShell + SEA) | https://habr.com/ru/articles/1117024/
+2026-12-07 14:40 | Как колонки из 1С появляются в DWH сами? | https://habr.com/ru/articles/1117022/
+2026-12-07 14:40 | Китай показал координацию разных боевых роботов: разбираем с экспертом | https://habr.com/ru/companies/361robotics/articles/1117020/
+2026-12-07 13:48 | Приоритизация 400+ заявок в квартал: опыт внедрения скоринга в Nexign | https://habr.com/ru/articles/1116800/
 2026-12-07 14:27 | RuStore – не еще одна кнопка в CI: что добавить в требования к Android-приложению | https://habr.com/ru/companies/amiga_ru/articles/1117018/
 2026-12-07 14:27 | Security Week 2650: драма вокруг протоколов шифрования | https://habr.com/ru/companies/kaspersky/articles/1116796/
 2026-12-07 14:23 | Data Vault 2.0: как мы перестали тонуть в JOIN'ах | https://habr.com/ru/companies/neoflex/articles/1117012/
