@@ -1,3 +1,7 @@
+2026-12-07 16:13 | Дал Claude Code руки в своём Safari и повесил на них замки | https://habr.com/ru/articles/1117064/
+2026-12-07 16:00 | Думает ли Qwen на китайском? | https://habr.com/ru/articles/1117062/
+2026-12-07 15:54 | Бюджет ИИ-пилота: в модельном расчете на токены уходит только 3% бюджета | https://habr.com/ru/companies/cloud_ru/articles/1115538/
+2026-12-07 13:48 | Приоритизация 400+ заявок в квартал: опыт внедрения скоринга в Nexign | https://habr.com/ru/companies/nexign/articles/1116800/
 2026-12-07 15:40 | Claude за 18 минут нашёл неисправный подшипник по 2-минутной записи звука машины: как это работает и где ошибётся | https://habr.com/ru/companies/syntx_ai/articles/1116998/
 2026-12-07 15:35 | Как работает протокол A2A в контексте ИИ-агентов | https://habr.com/ru/companies/bothub/articles/1117054/
 2026-12-07 15:23 | Как наш DSL помог нам написать больше 800 UI-тестов для Android с AI-агентами | https://habr.com/ru/companies/uzum/articles/1094380/
