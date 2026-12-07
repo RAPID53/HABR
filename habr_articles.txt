@@ -1,3 +1,16 @@
+2026-12-07 14:27 | RuStore – не еще одна кнопка в CI: что добавить в требования к Android-приложению | https://habr.com/ru/companies/amiga_ru/articles/1117018/
+2026-12-07 14:27 | Security Week 2650: драма вокруг протоколов шифрования | https://habr.com/ru/companies/kaspersky/articles/1116796/
+2026-12-07 14:23 | Data Vault 2.0: как мы перестали тонуть в JOIN'ах | https://habr.com/ru/companies/neoflex/articles/1117012/
+2026-12-07 14:21 | Бот, который не сочиняет Трудовой кодекс РБ: как мы убрали галлюцинации — и почему он иногда честно отказывается | https://habr.com/ru/articles/1117010/
+2026-12-07 14:19 | От Rosebud до 12345: разбираем кинопароли с точки зрения кибербезопасности | https://habr.com/ru/specials/1115988/
+2026-12-07 14:18 | Дубль и хет‑трик. О некоторых наших авторах, не остановившихся на единственной книге | https://habr.com/ru/companies/bhv_publishing/articles/1117008/
+2026-12-07 14:07 | Как устроен протокол MCP | https://habr.com/ru/companies/bothub/articles/1117006/
+2026-12-07 14:06 | Как мы в ТехВилле превратили инженерные идеи в работающие решения | https://habr.com/ru/companies/vkusvill/articles/1117004/
+2026-12-07 13:50 | В C# new больше не значит кучу — до первой лишней строчки | https://habr.com/ru/companies/otus/articles/1084912/
+2026-12-07 13:43 | [Перевод] Что нового в Next.js 16.5 | https://habr.com/ru/articles/1116994/
+2026-12-07 13:34 | ТОП-5 ИБ‑событий недели по версии Jet CSIRT | https://habr.com/ru/companies/jetinfosystems/articles/1116992/
+2026-12-07 13:31 | Что умеет redb.Core: одна страница со всеми возможностями | https://habr.com/ru/articles/1116990/
+2026-12-07 13:29 | DataDog State of Java 2026. Самое Важное | https://habr.com/ru/articles/1116988/
 2026-12-07 13:08 | Мы не строили агента: ИИ-ревью кода 1С как обычная CI-джоба | https://habr.com/ru/companies/ru_mts/articles/1115944/
 2026-12-07 13:04 | Фильтр Блума: Как спасти БД от «пустых» запросов? | https://habr.com/ru/articles/1116980/
 2026-12-07 13:02 | Краткий толковый словарь новояза | https://habr.com/ru/articles/1116978/
