@@ -1,3 +1,7 @@
+2026-12-07 22:14 | Если главный эффект LLM — не замена человека, а возможность впервые инженерно увидеть и перестроить собственный разум? | https://habr.com/ru/articles/1117156/
+2026-12-07 21:58 | Discriminated Unions в C# 15 | https://habr.com/ru/articles/1117152/
+2026-12-07 21:48 | [Перевод] Познание до самого дна | https://habr.com/ru/articles/1115236/
+2026-12-07 21:48 | Strata — Qwen4-35B‑A3B на RTX 3070 8 ГБ (102 t/s) | https://habr.com/ru/articles/1117150/
 2026-12-07 21:31 | На бомж-пакетах Tesla V100 в высшую лигу: IBM AC922. Память | https://habr.com/ru/articles/1117138/
 2026-12-07 21:20 | История одного освежителя воздуха | https://habr.com/ru/articles/1117142/
 2026-12-07 20:58 | Телефон, которого нет: принимаем push Firebase на чистом PHP | https://habr.com/ru/articles/1117130/
