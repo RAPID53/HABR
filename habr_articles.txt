@@ -1,3 +1,16 @@
+2026-12-08 06:35 | Яндекс.Забота, или Франшиза в шестьсот тысяч | https://habr.com/ru/articles/1117170/
+2026-12-08 06:30 | Лучшие радиаторы отопления для квартиры — честный обзор. Физика и маркетинг, нужное подчеркнуть. Москва vs регионы | https://habr.com/ru/articles/1117100/
+2026-12-08 06:30 | Определились финалисты зрительского голосования Players' Voice на The Game Awards 2026 | https://habr.com/ru/companies/ggsel/articles/1117144/
+2026-12-08 06:30 | Разработка с ИИ-агентами: за что мы платим после генерации | https://habr.com/ru/articles/1115646/
+2026-12-08 06:11 | Мы доверили шахматную партию ChatGPT и DeepSeek. Один из них уверенно привёл нас к поражению | https://habr.com/ru/articles/1117198/
+2026-12-08 06:01 | Аналитик Seaport Securities допустил повторное увольнение Дженсена Хуанга с поста главы NVIDIA | https://habr.com/ru/companies/ggsel/articles/1117126/
+2026-12-08 05:55 | Как Flutter Web восстаёт из мёртвых: Wasm, Impeller и Safari на iPhone | https://habr.com/ru/articles/1117124/
+2026-12-08 05:52 | Вышел проект go-anything, который помогает переписывать игры и приложения на Go | https://habr.com/ru/articles/1117194/
+2026-12-08 05:51 | Одинаковое число ID — разная память: BitSet, RoaringBitmap и int[] в Java | https://habr.com/ru/companies/otus/articles/1101928/
+2026-12-08 05:50 | Парсер заявок, Telegram-бот и собственная витрина отчётов: как сервисная компания автоматизировала ТОиР | https://habr.com/ru/companies/okdesk/articles/1114746/
+2026-12-08 05:46 | Планировщик, запоминающий договоренности, ИИ-агент для отдела продаж и ещё 8 российских стартапов | https://habr.com/ru/companies/productradar/articles/1117028/
+2026-12-08 05:36 | Событийная архитектура: как работает и когда нужна | https://habr.com/ru/articles/1116972/
+2026-12-08 03:46 | Как мы собрали единые вебхуки и MCP поверх банковских выписок — и почему отказались от готовых интеграций с CRM | https://habr.com/ru/articles/1116834/
 2026-12-08 05:32 | Платежи для маркетплейсов: как подобрать эквайринг и настроить расчёты с поставщиками | https://habr.com/ru/companies/habr_moneta/articles/1117188/
 2026-12-08 05:30 | Несколько слов о стабильности работы Zalando Postgres Operator в production: различные проблемы DCS | https://habr.com/ru/companies/flant/articles/1116716/
 2026-12-08 05:30 | Альпёге заявил о решении abc-гипотезы. Что лежит в 41 файле Lean | https://habr.com/ru/articles/1117186/
