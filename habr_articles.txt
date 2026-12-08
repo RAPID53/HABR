@@ -1,3 +1,23 @@
+2026-12-08 14:13 | [Перевод] Самодостаточные репозитории проектов | https://habr.com/ru/companies/piter/articles/1117520/
+2026-12-08 14:03 | Unity Spark. Обзор новой платформы для создания игр | https://habr.com/ru/articles/1117518/
+2026-12-08 14:01 | Wi‑Fi есть, а данных в учётной системе нет. Где искать сбой? | https://habr.com/ru/companies/cleverence/articles/1117108/
+2026-12-08 14:00 | 96 ГБ памяти и процессор на 5,1 ГГц: Khadas выпустил мини-ПК Mind Pro за 3 999 $ | https://habr.com/ru/companies/selectel/articles/1117384/
+2026-12-08 13:53 | [Перевод] Вацлав Смил: Инновации с ложкой дёгтя | https://habr.com/ru/articles/1113548/
+2026-12-08 13:47 | Лендинг за 7000 рублей, куда мы идем? | https://habr.com/ru/articles/1117508/
+2026-12-08 13:45 | Вебинар MWS AI: как организовать разметку конфиденциальных данных в своем контуре | https://habr.com/ru/companies/mts_ai/articles/1117512/
+2026-12-08 13:22 | NKT: «xterm + WebSocket — и готово». Почему бы не делать удобно, и сколько это стоит на самом деле | https://habr.com/ru/articles/1117472/
+2026-12-08 13:20 | Как заказчики выбирают подрядчика для дачи: роль рекламы, портфолио и цены | https://habr.com/ru/companies/avitoads/articles/1117504/
+2026-12-08 13:17 | Когда базовые принципы качественного UX становятся догмой или ловушкой: куда исчезает авторский почерк дизайнера | https://habr.com/ru/articles/1117502/
+2026-12-08 13:16 | Где SAST теряет след: callback, Promise и EventEmitter в Node.js | https://habr.com/ru/companies/swordfish_security/articles/1117500/
+2026-12-08 13:07 | Как связать Rust с Lua с помощью mlua | https://habr.com/ru/articles/1117498/
+2026-12-08 13:03 | Структура нейрослопа: почему даже у хорошего нейротекста есть нежный аромат LLM | https://habr.com/ru/companies/ru_mts/articles/1111638/
+2026-12-08 13:02 | Figma больше не нужна, ИИ делает все. А теперь к реальности | https://habr.com/ru/articles/1117496/
+2026-12-08 13:01 | Ловушки CSS. Где CSS обдурачит вас | https://habr.com/ru/companies/ruvds/articles/1114588/
+2026-12-08 13:00 | Zotac представила мини-ПК с Core Ultra 300, Wi-Fi 7 и двумя Thunderbolt 4 | https://habr.com/ru/companies/selectel/articles/1117382/
+2026-12-08 12:59 | LLM как тренажёр собеседования: вопросы, уточнения и разбор ответов | https://habr.com/ru/companies/bothub/articles/1117478/
+2026-12-08 12:57 | Сделал PoC песочницы для A2UI: ИИ агент меняет UI Android приложения без изменения кода в реальном времени | https://habr.com/ru/articles/1117492/
+2026-12-08 12:55 | Опубликовано семь первых снимков телескопа «Роман» | https://habr.com/ru/articles/1117490/
+2026-12-08 12:55 | Вторая молодость китайских весов Picooc S3 Lite. Мигрируем на локальную open-source прошивку | https://habr.com/ru/articles/1117488/
 2026-12-08 12:45 | Ноябрьский дайджест — деплой из реестра, расходы по проектам и ИИ-компоненты | https://habr.com/ru/companies/timeweb/articles/1117484/
 2026-12-08 12:43 | История изменений Директа в Excel: JSON-ом в Chrome | https://habr.com/ru/articles/1117480/
 2026-12-08 12:41 | Убедительно не значит правильно. Как AI не потерять связь с реальностью | https://habr.com/ru/articles/1117458/
