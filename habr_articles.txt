@@ -1,3 +1,9 @@
+2026-12-08 05:32 | Платежи для маркетплейсов: как подобрать эквайринг и настроить расчёты с поставщиками | https://habr.com/ru/companies/habr_moneta/articles/1117188/
+2026-12-08 05:30 | Несколько слов о стабильности работы Zalando Postgres Operator в production: различные проблемы DCS | https://habr.com/ru/companies/flant/articles/1116716/
+2026-12-08 05:30 | Альпёге заявил о решении abc-гипотезы. Что лежит в 41 файле Lean | https://habr.com/ru/articles/1117186/
+2026-12-08 05:03 | 1С, BPM и Роботы | https://habr.com/ru/companies/haulmont/articles/1115898/
+2026-12-08 05:01 | Автономный MDM отбирает работу у meat proxy: что останется админу | https://habr.com/ru/companies/safemobile/articles/1117134/
+2026-12-08 04:34 | «Код.ру»: в Telegram появилась платная приоритетная поддержка за 10 Gram | https://habr.com/ru/articles/1117180/
 2026-12-08 04:27 | [Перевод] Даташит RP2350 неясно описывал запросы DMA. Потактовые замеры нашли скрытое рукопожатие | https://habr.com/ru/articles/1117178/
 2026-12-08 04:22 | Обновление проекта KillerPDF 1.9.9 — редактора PDF с открытым исходным кодом для Windows 10/11 | https://habr.com/ru/articles/1117058/
 2026-12-08 04:00 | Get-or-create в PostgreSQL 19: что меняет ON CONFLICT DO SELECT | https://habr.com/ru/articles/1117104/
