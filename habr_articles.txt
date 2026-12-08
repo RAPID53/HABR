@@ -1,3 +1,17 @@
+2026-12-08 15:25 | Пять мест в PostgreSQL, где вы ошибётесь, даже если пишете SQL годами | https://habr.com/ru/companies/otus/articles/1106840/
+2026-12-08 15:07 | Что изменилось в 1С для склада, производства, бухгалтерии и кассы | https://habr.com/ru/companies/infostart/articles/1117556/
+2026-12-08 15:05 | ИИ-агент и Vaultwarden: почему я отказался от bw serve и как отучил MCP-сервер Bitwarden зависать | https://habr.com/ru/articles/1117554/
+2026-12-08 15:02 | Релиз дистрибутива для съёмных носителей MiniOS 6.0 | https://habr.com/ru/articles/1117208/
+2026-12-08 15:01 | Свой флоу для Claude Code: спека, TDD, ревью с проверкой находок. И почему он дороже, чем хотелось | https://habr.com/ru/articles/1117546/
+2026-12-08 15:00 | Viwoods представила два E Ink-планшета на Android 16 — AiPaper Pro и AiPaper Go | https://habr.com/ru/companies/selectel/articles/1117386/
+2026-12-08 14:49 | 109 тэйков про AI и мир, который уже начал переваривать сам себя | https://habr.com/ru/articles/1117548/
+2026-12-08 14:46 | Фильтр для воды: границы возможностей и нужно ли их щупать в домашних условиях | https://habr.com/ru/companies/aquaphor/articles/1111990/
+2026-12-08 14:45 | Типы данных в Go | https://habr.com/ru/articles/1117544/
+2026-12-08 14:30 | Kyutai представила модель на 31 млн параметров уровня 618-миллионной | https://habr.com/ru/companies/selectel/articles/1117516/
+2026-12-08 14:27 | AIJ Deep Dive: от корпоративного ИИ до моделей, способных понимать физический мир | https://habr.com/ru/specials/1117434/
+2026-12-08 14:20 | Операция Dark Poll. Как APT10051 использовала ZabLoader для построения скрытой mesh-сети поверх Zabbix | https://habr.com/ru/companies/pt/articles/1117360/
+2026-12-08 14:19 | Лучший хостинг для PHP-приложений и сайтов на Laravel в 2027 | https://habr.com/ru/companies/amvera/articles/1117532/
+2026-12-08 14:17 | Пароли, passkeys, дипфейки и ИИ-агенты: глобальное состояние аутентификации в 2026 году | https://habr.com/ru/articles/1116532/
 2026-12-08 14:13 | [Перевод] Самодостаточные репозитории проектов | https://habr.com/ru/companies/piter/articles/1117520/
 2026-12-08 14:03 | Unity Spark. Обзор новой платформы для создания игр | https://habr.com/ru/articles/1117518/
 2026-12-08 14:01 | Wi‑Fi есть, а данных в учётной системе нет. Где искать сбой? | https://habr.com/ru/companies/cleverence/articles/1117108/
