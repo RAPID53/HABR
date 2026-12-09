@@ -1,3 +1,17 @@
+2026-12-09 16:14 | Объявлены победители премии Comedy Wildlife Photography Awards 2026 (осторожно, очень уморительно!) | https://habr.com/ru/articles/1118068/
+2026-12-09 16:07 | Ryntar — Elasticsearch-совместимый поисковый сервер на Rust в 2,75 раза быстрее | https://habr.com/ru/articles/1118080/
+2026-12-09 16:07 | «Дальнобойщики 3» вышли в Steam | https://habr.com/ru/articles/1118062/
+2026-12-09 16:04 | Вышла Nano Banana 3. Что известно про новый редактор изображений | https://habr.com/ru/companies/selectel/articles/1118024/
+2026-12-09 16:04 | Билайн отчитался о восстановлении связи, но сервисы всё ещё сбоят: что на самом деле произошло 8–9 декабря | https://habr.com/ru/articles/1118042/
+2026-12-09 16:02 | Полиглот, да не тот | https://habr.com/ru/articles/1118078/
+2026-12-09 16:01 | [Перевод] Исследование производительности блочных бэкендов для SAN и локального хранения | https://habr.com/ru/companies/aenix/articles/1118074/
+2026-12-09 15:37 | Принципы параллельной обработки данных в Spark | https://habr.com/ru/articles/1118058/
+2026-12-09 15:27 | Моноблочный и модульный ИБП: в чем разница топологий и где какая уместнее | https://habr.com/ru/companies/se_blog/articles/1118052/
+2026-12-09 15:26 | Китайский фермер вручную построил 63 робота только на механических связях | https://habr.com/ru/companies/361robotics/articles/1118050/
+2026-12-09 15:22 | F6 фиксирует эксплуатацию критической уязвимости NemesIIS в Microsoft IIS и АSP.NET в атаках на российские компании | https://habr.com/ru/companies/F6/articles/1118048/
+2026-12-09 15:18 | Агенты используют скрытый «язык» для координации. Главный юрист Microsoft предупреждает об опасности | https://habr.com/ru/companies/361robotics/articles/1118046/
+2026-12-09 14:40 | Запись вебинара «Новая инженерия разработки: ИИ-агенты, quality gates и безопасный код» | https://habr.com/ru/companies/pvs-studio/articles/1118038/
+2026-12-09 14:34 | MyLLM 1.0: все ваши подписки на нейросети в одном шлюзе для всей команды (Open Source) | https://habr.com/ru/articles/1118036/
 2026-12-09 14:22 | 600 фильмов, или Почему мы носим маски | https://habr.com/ru/companies/alfa/articles/1116802/
 2026-12-09 14:15 | Таймаут запроса в Java: кто остановит его подзадачи? | https://habr.com/ru/companies/otus/articles/1101908/
 2026-12-09 14:09 | SOFROS OneView обзор нового функционала. Нотификация пользователей | https://habr.com/ru/companies/sofros/articles/1116812/
