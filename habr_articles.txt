@@ -1,3 +1,7 @@
+2026-12-10 04:37 | Особенности промышленного разведения синьоров | https://habr.com/ru/articles/1117578/
+2026-12-10 04:11 | Звезду годами считали пульсирующей, а ее тянет невидимка в 2,2 Солнца. Что ИИ нашел за неделю | https://habr.com/ru/articles/1118182/
+2026-12-10 04:01 | Qwen4 35B: Strata или llama.cpp? | https://habr.com/ru/articles/1118154/
+2026-12-10 03:18 | Релиз кроссплатформенного видеоредактора OpenShot 4.3.0 | https://habr.com/ru/articles/1117890/
 2026-12-10 02:14 | Вышло обновление BitTorrent-клиента Transmission 4.1.5 | https://habr.com/ru/articles/1117940/
 2026-12-10 02:06 | Вышел Tails 7.19 | https://habr.com/ru/articles/1117726/
 2026-12-10 00:56 | Беспредел модераторов или где? | https://habr.com/ru/articles/1118180/
