@@ -1,3 +1,40 @@
+2026-12-10 14:26 | Обзор MWS AI Cowork: ИИ-агент для решения офисных задач | https://habr.com/ru/companies/ru_mts/articles/1118466/
+2026-12-10 14:20 | Почему ИИ до сих пор не в каждом промышленном роботе? Проводим эксперимент | https://habr.com/ru/companies/sberbank/articles/1118492/
+2026-12-10 14:17 | В Microsoft признали необходимость покупки более дорогих ПК для ускорения работы Windows 11 | https://habr.com/ru/articles/1118480/
+2026-12-10 14:07 | Бета-тестирование Платформы nanoCAD 27 | https://habr.com/ru/companies/nanosoft/articles/1118486/
+2026-12-10 14:00 | Gitlab Information Disclosure: 1000 и 1 способ узнать чужие секреты | https://habr.com/ru/companies/garda/articles/1116928/
+2026-12-10 13:57 | Дэйв Пламмер объяснил роль классических игр в Windows | https://habr.com/ru/articles/1118470/
+2026-12-10 13:57 | Из IT в рабочие профессии: почему это может быть шагом вперёд, а не назад | https://habr.com/ru/articles/1118482/
+2026-12-10 13:49 | Как мы за два месяца собрали ИИ-аналитика и почему просто «подключить LLM к базе» не работает | https://habr.com/ru/companies/flowwow/articles/1118478/
+2026-12-10 13:47 | QoS в SD-WAN: благо или «иллюзия» | https://habr.com/ru/companies/icl_group/articles/1118442/
+2026-12-10 13:45 | Дневник 1С-разработчика об ИИ. Запись 2: как работать с GPT и DeepSeek на выгрузке конфигурации | https://habr.com/ru/companies/infostart/articles/1118476/
+2026-12-10 13:40 | Обучаем с нуля русскоязычную языковую MoE-модель 0.5B с современной гибридной архитектурой MTP на железе за 50k. Часть 1 | https://habr.com/ru/articles/1115114/
+2026-12-10 13:37 | Samsung купила производителя систем охлаждения для ЦОД Modexus за $14,5 млрд | https://habr.com/ru/articles/1118464/
+2026-12-10 13:37 | Как «пустая» валидация замедляла PyTorch на 25% — и как я ускорил AMD Strix Halo на 42% при −22 °C | https://habr.com/ru/articles/1118474/
+2026-12-10 13:30 | Машинное обучение и ИИ: разбираем библиотеки Python от pandas до MLflow | https://habr.com/ru/companies/piter/articles/1118356/
+2026-12-10 13:29 | От Android до ОС Аврора: перенос библиотеки на Kotlin Multiplatform и создание общего UI | https://habr.com/ru/articles/1118468/
+2026-12-10 13:17 | Google: 13 квантовых компьютеров могут взломать ключ Bitcoin за 21 секунду | https://habr.com/ru/articles/1118462/
+2026-12-10 13:15 | Алгоритм вы знаете, но на собеседовании его не узнали: как читать условие задачи. Часть 1 | https://habr.com/ru/companies/otus/articles/1118234/
+2026-12-10 13:13 | Начали делать Text2SQL, закончили ИИ-агентом-аналитиком | https://habr.com/ru/companies/alfa/articles/1117868/
+2026-12-10 13:13 | NKT: Киллер фича № 9, Ассистент DevOps | https://habr.com/ru/companies/autocod/articles/1118414/
+2026-12-10 13:13 | Настройка ФАПЧ на китайском микроконтроллере | https://habr.com/ru/articles/1118460/
+2026-12-10 13:11 | Qwen4-35B‑A3B на 10 ГБ RTX 3080 и 48 ГБ DDR4: 67 ток/с в llama.cpp, разбор Engram/MTP и свой стенд с замерами | https://habr.com/ru/articles/1118458/
+2026-12-10 13:09 | Pocket Koan: агент для Android на подписке OpenCode | https://habr.com/ru/articles/1118456/
+2026-12-10 13:06 | Почему PostgreSQL 18 запрещает пользовательские функции в VIRTUAL generated columns | https://habr.com/ru/companies/ppr/articles/1118336/
+2026-12-10 13:03 | Конец приватности мыслей? Вышла Universal Brain Model, предсказывающая эмоции и действия | https://habr.com/ru/companies/selectel/articles/1118136/
+2026-12-10 13:01 | Свой FM-приёмник без паяльника: первый шаг в мир SDR | https://habr.com/ru/companies/ruvds/articles/1114908/
+2026-12-10 12:59 | Ленивый импорт через API библиотеки: небольшой эксперимент с функциями и компонентами React | https://habr.com/ru/articles/1118450/
+2026-12-10 12:58 | Kubernetes на oVirt без YAML: разворачиваем кластер управления «Штурвала» через GUI | https://habr.com/ru/companies/chislitellab/articles/1118436/
+2026-12-10 12:57 | Диски на PS перестанут выпускать 1 января 2028 года | https://habr.com/ru/articles/1118448/
+2026-12-10 12:53 | Что поручить ИИ в таск-менеджере: сценарии через MCP и API | https://habr.com/ru/companies/leadertask/articles/1118446/
+2026-12-10 12:53 | От падения к shell: эксплуатация CVE-2023-50965 в MicroHttpServer | https://habr.com/ru/articles/1118444/
+2026-12-10 12:50 | Команда распалась, а мир остался. Как моя новелла превратилась в пошаговый рогалик | https://habr.com/ru/articles/1118434/
+2026-12-10 12:45 | Перепись Рунета: просканировали 500 500 доменов.RU и склеили с базой ФНС — что нашли внутри | https://habr.com/ru/articles/1118438/
+2026-12-10 12:40 | Родные атаки на трёх языках: как устроен и как проверялся детектор промпт-инъекций | https://habr.com/ru/articles/1118430/
+2026-12-10 12:39 | Сертификат FNMT глазами разработчика: X.509, PKCS#12 и несколько хранилищ, в которых он теряется | https://habr.com/ru/articles/1118428/
+2026-12-10 12:37 | Обычные регламенты редко соблюдают на 100%, поэтому мы «зашили» их в саму систему | https://habr.com/ru/companies/business_pad/articles/1118424/
+2026-12-10 12:26 | Как я менеджер паролей сделал и при чём тут habr‑random‑coffee bot | https://habr.com/ru/articles/1118420/
+2026-12-10 12:23 | Вышла версия TrueNAS 27 | https://habr.com/ru/articles/1118206/
 2026-12-10 12:17 | С чем вы столкнётесь, если решите написать на С++ фреймворк. На примере BT-YE | https://habr.com/ru/articles/1118412/
 2026-12-10 12:15 | Как я создал карту туристических штампов: SQLite, картографическая генерализация и OpenCV | https://habr.com/ru/articles/1118410/
 2026-12-10 12:15 | «Грядки без садовника»: почему средства защиты информации после качественного внедрения перестают работать | https://habr.com/ru/companies/jetinfosystems/articles/1118366/
