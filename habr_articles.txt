@@ -1,3 +1,34 @@
+2026-12-10 10:39 | Hetzner открыт на 99 %, но с мобильных обрывается: какие хостеры открыты из России в декабре | https://habr.com/ru/articles/1118354/
+2026-12-10 10:35 | Плюс что? Разбираемся, что может быть намешано в PLA+, ABS+ и PETG+ | https://habr.com/ru/articles/1118016/
+2026-12-10 10:32 | Хроники ЦОД 2026: где искали мощность и чего ждать в 2027-м | https://habr.com/ru/companies/croc/articles/1118352/
+2026-12-10 10:29 | Что делать после внутреннего хакатона, чтобы прототип дошёл до пилота | https://habr.com/ru/companies/night_street/articles/1118348/
+2026-12-10 10:27 | RAG-системы. Часть II: расчёт GPU-ресурсов для моделей векторизации | https://habr.com/ru/companies/itglobalcom/articles/1118346/
+2026-12-10 10:26 | Нейросеть решила задачу. Пользователю об этом не сказали, хотя по логам ошибки не было | https://habr.com/ru/articles/1118344/
+2026-12-10 10:24 | Как проверить затраты по контракту ГОЗ в 1С до перехода на новые правила | https://habr.com/ru/companies/infostart/articles/1118342/
+2026-12-10 10:23 | Как мы закрыли доступ к служебным логам в Windows-портале | https://habr.com/ru/companies/multifactor/articles/1118340/
+2026-12-10 10:21 | Что проверить за три часа с мобильным прокси MobileProxy.Space: маршрут, смену IP и региональное правило | https://habr.com/ru/companies/mobileproxy/articles/1118338/
+2026-12-10 10:01 | MiniMax открыла движок MFlashKV: KV-кэш нейросетей переезжает из HBM на SSD | https://habr.com/ru/companies/selectel/articles/1117970/
+2026-12-10 09:57 | ИИ хранилище на Tool RAG + немножко harness и evals | https://habr.com/ru/articles/1112304/
+2026-12-10 09:51 | Фотосинтез и энтропия | https://habr.com/ru/articles/1118332/
+2026-12-10 09:42 | Claude пишет код, Codex ревьювит. Зачем нам IDE? | https://habr.com/ru/companies/haulmont/articles/1118010/
+2026-12-10 09:41 | Россияне смогут проверить количество своих банковских карт через сервис НСПК | https://habr.com/ru/articles/1118326/
+2026-12-10 09:31 | ML-KEM и решётки. Что реально опубликовала Anthropic и что в новостях неправда | https://habr.com/ru/companies/spring_aio/articles/1118324/
+2026-12-10 09:30 | Как вернуть в Firefox прямые углы | https://habr.com/ru/articles/1118322/
+2026-12-10 09:30 | Представлен бесплатный сервис Ideoglyph для понимания фундаментальных наук в виде думскроллинга на прокачку мозга | https://habr.com/ru/articles/1118320/
+2026-12-10 09:27 | Зачем на жестком диске отверстие «Не закрывать» и что будет, если его заклеить | https://habr.com/ru/companies/x-com/articles/1118312/
+2026-12-10 09:25 | Space выпустил российскую альтернативу VMware vVols | https://habr.com/ru/companies/spacevm/articles/1118310/
+2026-12-10 09:15 | Развиваю S3-сервис на FastAPI:  Pre-signed URL на загрузку, RBAC и автоудаление логов | https://habr.com/ru/companies/first/articles/1116816/
+2026-12-10 09:07 | Сон как часть рабочего процесса | https://habr.com/ru/companies/X5Tech/articles/1118300/
+2026-12-10 09:07 | Говорящие единороги, или почему в 2019 году GPT-2 сочли слишком опасной для публикации | https://habr.com/ru/companies/selectel/articles/1117002/
+2026-12-10 09:05 | Что происходит с std::vector, когда в нём кончается место | https://habr.com/ru/companies/otus/articles/1116680/
+2026-12-10 09:04 | ML-эксперимент: можно ли предсказать рост акций MOEX по финансовым новостям | https://habr.com/ru/companies/karpov_courses/articles/1118298/
+2026-12-10 09:03 | «Базальт СПО» выпустила новую версию ОС «Альт Рабочая станция К» | https://habr.com/ru/companies/basealtspo/articles/1118296/
+2026-12-10 09:01 | ДИЗАЙН х БРЕНД (большое руководство в числах): исследования, метрики, примеры, польза и громкие ребрендинги 2026 г | https://habr.com/ru/companies/domclick/articles/1115774/
+2026-12-10 09:01 | Речь без обрывов: как мы улучшали звук звонков на сервере | https://habr.com/ru/companies/yandex_cloud_and_infra/articles/1117602/
+2026-12-10 09:01 | О некоторых моих экспериментах в области поиска альтернативного пути сквозного травления листовых металлов | https://habr.com/ru/companies/ruvds/articles/1116658/
+2026-12-10 09:00 | Локальная модель написала мне игру за два часа. Почти без моего участия | https://habr.com/ru/articles/1117730/
+2026-12-10 09:00 | Типовые дефекты печатных плат, их причины и критерии приемлемости | https://habr.com/ru/companies/grangroup/articles/1100636/
+2026-12-10 08:21 | YDB DR Series. Протокол SQS для топиков YDB: как масштабировать чтение и не потерять совместимость с Kafka | https://habr.com/ru/companies/yandex_cloud_and_infra/articles/1117542/
 2026-12-10 08:48 | Системная аналитика без посредников. Как LLM решают задачи аналитика на основе кода | https://habr.com/ru/companies/nspk/articles/1108632/
 2026-12-10 08:42 | Дарио Амодеи признался, что одобрил скачивание пиратских книг через торрент | https://habr.com/ru/articles/1118290/
 2026-12-10 08:38 | Как мы делали ИИ-агента для аналитической платформы и почему «просто прикрутить LLM» не получилось | https://habr.com/ru/articles/1118170/
