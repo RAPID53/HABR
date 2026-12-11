@@ -1,3 +1,9 @@
+2026-12-11 20:07 | Вышел GPT-6.3 Astra. Сравниваем их с Claude и Gemini по качеству и стоимости | https://habr.com/ru/articles/1119110/
+2026-12-11 19:47 | Канал связи для локальной LLM поверх залоченного RDP. Собрал из буфера и диска | https://habr.com/ru/articles/1119124/
+2026-12-11 19:37 | Как превратить звезду в диско-шар и посылать картинки всей* галактикке (сам придумал) | https://habr.com/ru/articles/1118738/
+2026-12-11 19:29 | GPT-6.3 Astra обошла Claude Fable 5.2 в Terminal-Bench 4.1 | https://habr.com/ru/articles/1119116/
+2026-12-11 19:24 | OpenAI выпустила GPT-6.3 Astra | https://habr.com/ru/companies/bothub/articles/1119112/
+2026-12-11 19:16 | Съедобный робот может доставлять еду пострадавшим при стихийных бедствиях, а потом его тоже можно съесть | https://habr.com/ru/articles/1119108/
 2026-12-11 18:21 | Рынок ИИ-железа в 2027: что будет с ценами на видеокарты, память и серверы | https://habr.com/ru/companies/speshu_ai/articles/1118548/
 2026-12-11 18:17 | KorGE — мультиплатформенный игровой движок на Kotlin | https://habr.com/ru/articles/1115258/
 2026-12-11 18:15 | Марковиц и 1/N | https://habr.com/ru/articles/1101986/
