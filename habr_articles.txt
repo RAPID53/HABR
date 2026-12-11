@@ -1,3 +1,9 @@
+2026-12-11 18:21 | Рынок ИИ-железа в 2027: что будет с ценами на видеокарты, память и серверы | https://habr.com/ru/companies/speshu_ai/articles/1118548/
+2026-12-11 18:17 | KorGE — мультиплатформенный игровой движок на Kotlin | https://habr.com/ru/articles/1115258/
+2026-12-11 18:15 | Марковиц и 1/N | https://habr.com/ru/articles/1101986/
+2026-12-11 18:09 | Опыты с AI Halo — часть 2 | https://habr.com/ru/articles/1100320/
+2026-12-11 17:45 | Что у советских гиков было вместо Википедии:  Журналы, часть 1 | https://habr.com/ru/companies/studyai/articles/1117640/
+2026-12-11 17:40 | От подсветки плиток в умном доме до EasyDevKit: как устроены эффекты в Compose Multiplatform | https://habr.com/ru/articles/1119100/
 2026-12-11 17:35 | Из пушки (нейросетей) по 3D-принтеру. Часть 1 — слушаем | https://habr.com/ru/articles/1119094/
 2026-12-11 17:33 | Как журнал Q1 опубликовал плагиат моей работы | https://habr.com/ru/articles/1119098/
 2026-12-11 17:30 | Гига Писарь выучил английский | https://habr.com/ru/companies/gigapisar/articles/1119096/
