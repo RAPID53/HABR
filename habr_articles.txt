@@ -1,3 +1,7 @@
+2026-12-12 16:51 | Выборочная маршрутизация на роутере в конце 2026: разбор аналогов, аудит безопасности и релиз KeenProxy 1.1.1 | https://habr.com/ru/articles/1119294/
+2026-12-12 16:51 | Белые списки: yandex.ru открыт, а виртуалка в Yandex Cloud закрыта | https://habr.com/ru/companies/redatlas/articles/1119292/
+2026-12-12 16:44 | Итоги года у вайбкодеров | https://habr.com/ru/articles/1119282/
+2026-12-12 16:42 | Не Neuralese, не Humanese, не Modelese, а MAIHese | https://habr.com/ru/articles/1119266/
 2026-12-12 16:15 | [Перевод] np.random.seed(42) в научных данных: прочесал 8 млн статей, детектор отметил 419 | https://habr.com/ru/articles/1119280/
 2026-12-12 16:07 | Диалоги о концепции 1С:ERP 2027 | https://habr.com/ru/articles/1119272/
 2026-12-12 15:46 | Что делать, когда AI делает возможным всё | https://habr.com/ru/articles/1119262/
