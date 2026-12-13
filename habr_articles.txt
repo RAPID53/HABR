@@ -1,3 +1,14 @@
+2026-12-13 11:34 | [Перевод] Как объяснять детям разложение на простые множители на примере вырезания снежинок | https://habr.com/ru/articles/1118650/
+2026-12-13 11:20 | SyaoKVM ад и боль от Supermicro BMC | https://habr.com/ru/articles/1119482/
+2026-12-13 11:16 | [Перевод] Что именно делает malloc | https://habr.com/ru/articles/1119480/
+2026-12-13 11:11 | Куда стучится твой комп, пока ты ничего не делаешь? | https://habr.com/ru/articles/1119476/
+2026-12-13 11:03 | chillffi: Фреймворк для простой, изолированной и динамической работы с FFI в Rust | https://habr.com/ru/articles/1119422/
+2026-12-13 10:58 | [Перевод] Мой однопоточный мозг: инструкция по выживанию | https://habr.com/ru/articles/1119450/
+2026-12-13 10:40 | Командный режим для нейросетей: Perplexity разрешила коллегам и ИИ-агентам работать в одном чате | https://habr.com/ru/companies/studyai/articles/1119468/
+2026-12-13 10:39 | В поисках плеера Дэнни Мёрфи из X-Files | https://habr.com/ru/articles/1119454/
+2026-12-13 10:33 | Подбор журнала Scopus из 30 000 изданий с векторным поиском | https://habr.com/ru/articles/1119466/
+2026-12-13 10:31 | Как устроен Omalauncher, Android-лаунчер с Arch Linux и ИИ-агентами | https://habr.com/ru/articles/1119462/
+2026-12-13 10:30 | GigaChat 4 708B и DeepSeek V4.1 Flash: сравнение в Pi, OpenCode и DeepSeek Harness | https://habr.com/ru/articles/1119324/
 2026-12-13 10:15 | «Ещё капельку, Барсик». Или приключения Tesla V100 в 2026 году. Часть 1 | https://habr.com/ru/articles/1119448/
 2026-12-13 10:07 | Энтузиаст превратил оригинальную Diablo в игру от первого лица | https://habr.com/ru/articles/1119432/
 2026-12-13 10:00 | Эмулятор Радио-86РК: семнадцать лет спустя | https://habr.com/ru/articles/1119446/
