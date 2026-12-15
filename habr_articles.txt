@@ -1,3 +1,29 @@
+2026-12-15 12:50 | Как я настраиваю автопостинг. И ошибки, которые я на этом сделал | https://habr.com/ru/articles/1120380/
+2026-12-15 12:46 | Маша, Медведь и мешок денег | https://habr.com/ru/articles/1120376/
+2026-12-15 12:45 | Как автоматически сохранять договорённости в CRM после звонка | https://habr.com/ru/companies/novofon/articles/1120374/
+2026-12-15 12:44 | «Диск умирает», а это OOM: как читать dmesg ноды через kubectl debug node без SSH | https://habr.com/ru/articles/1120366/
+2026-12-15 12:41 | Представлен открытый проект RSCode — VS Code переписали на Rust с помощью нейросетей | https://habr.com/ru/articles/1120182/
+2026-12-15 12:39 | Вывод легаси — это организационная задача | https://habr.com/ru/companies/alfa/articles/1120222/
+2026-12-15 12:39 | Компьютерная криминалистика: артефакты телеметрии Microsoft Defender | https://habr.com/ru/companies/usergate/articles/1119918/
+2026-12-15 12:38 | Жизнь после Ingress NGINX: сравнительное исследование Ingress-контроллеров Kubernetes | https://habr.com/ru/companies/kaspersky/articles/1120278/
+2026-12-15 12:29 | CSS Wrapped 2026: anchor positioning и переходы между страницами стали Baseline. Что уже можно брать в прод | https://habr.com/ru/articles/1120364/
+2026-12-15 12:29 | От разработки лекарств до биологических угроз: почему учёные решили следить за нейросетями | https://habr.com/ru/companies/speshu_ai/articles/1120362/
+2026-12-15 12:29 | Комнатное растение проникло и продолжило рост в PS5 | https://habr.com/ru/articles/1120360/
+2026-12-15 12:13 | Народный ARM для промки: краткий обзор процессоров RockChip и их возможностей | https://habr.com/ru/articles/1120358/
+2026-12-15 12:13 | Как ИИ сдвигает границы ответственности в команде | https://habr.com/ru/companies/ru_mts/articles/1114218/
+2026-12-15 12:10 | Три диалекта SQL в одном Docker-контейнере: знакомимся с Digital Q.DataBase 18.2 | https://habr.com/ru/companies/diasoft_company/articles/1120356/
+2026-12-15 12:09 | Тестировщик пишет под iOS, iOS-разработчик — под Android. Что теперь делать с глубокой экспертизой | https://habr.com/ru/companies/garage8/articles/1120354/
+2026-12-15 12:08 | Задача висит в Jira неделю: почему прокрастинация не про лень, а про эмоции | https://habr.com/ru/articles/1120352/
+2026-12-15 12:02 | Kling 4.5 вышла: до 45 секунд видео со звуком и черновики в 480p. Доступ из России без VPN | https://habr.com/ru/companies/speshu_ai/articles/1120348/
+2026-12-15 11:56 | Обучаем с нуля русскоязычную языковую MoE-модель 0.5B с современной гибридной архитектурой MTP на железе за 50k. Часть 2 | https://habr.com/ru/articles/1118176/
+2026-12-15 11:52 | Продвижение в нейросетях через подборки: использует ли ChatGPT сведения о компании в ответе | https://habr.com/ru/articles/1120346/
+2026-12-15 11:47 | LG Display работает над специальным экраном для лиц человекоподобных роботов | https://habr.com/ru/articles/1120326/
+2026-12-15 11:44 | Как перестать мешать айтишникам работать (и начать жить) | https://habr.com/ru/companies/bhv_publishing/articles/1120342/
+2026-12-15 11:42 | Геймдев в браузере: пишем игру на Phaser.js | https://habr.com/ru/companies/simbirsoft/articles/1120340/
+2026-12-15 11:39 | Как обойти блокировку Claude в России | https://habr.com/ru/articles/1120338/
+2026-12-15 11:31 | Проверка слепого прогноза по гравитации на свежих данных Gaia DR4: широкие двойные отклонились на 3,9σ | https://habr.com/ru/articles/1120334/
+2026-12-15 11:31 | Генеральский эффект как метод тестирования ПО | https://habr.com/ru/articles/1120318/
+2026-12-15 11:27 | Расходы Wikimedia на оборудование утроились с декабря 2025 года | https://habr.com/ru/articles/1120320/
 2026-12-15 11:19 | Куда делись директора по телефонизации? И куда денутся директора по цифровизации? | https://habr.com/ru/articles/1120330/
 2026-12-15 11:10 | Какой айтишник не любит быстрых программ | https://habr.com/ru/articles/1119330/
 2026-12-15 11:07 | Сбой в облачных сервисах Logitech Harmony сделал ТВ‑пульты нерабочими | https://habr.com/ru/articles/1120310/
