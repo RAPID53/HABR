@@ -1,3 +1,10 @@
+2026-12-15 20:27 | [Перевод] 512 КиБ оперативки, чип без документации и Claude. Как я запустил Rockbox на MP3-плеере за $9 | https://habr.com/ru/companies/otus/articles/1116058/
+2026-12-15 20:20 | Salaat Time Engine для Salaat Time 3.0 на C и ITL | https://habr.com/ru/articles/1120592/
+2026-12-15 19:53 | Две минуты музыки за 26 секунд на RTX 4090: как я выбирал движок для ACE Music V1 Flash в Ultimate Music Studio 6 | https://habr.com/ru/articles/1120568/
+2026-12-15 19:49 | Как не разработчику сделать Яндекс Станцию по‑настоящему умной: своя нейросеть и свой голос | https://habr.com/ru/articles/1120590/
+2026-12-15 19:35 | Qwen4-35B-A3B на трёх RTX 3090: сравниваю шесть inference-движков, speculative decoding и контекст до 1M токенов | https://habr.com/ru/articles/1120586/
+2026-12-15 19:34 | JetBrains переосмысляют свои IDE | https://habr.com/ru/articles/1120570/
+2026-12-15 19:33 | Как я собрал аналитику портфеля для Т-Инвестиций в одном HTML-файле: без бэкенда, с честным XIRR и скорингом ВДО | https://habr.com/ru/articles/1120584/
 2026-12-15 19:25 | KitRover: машинка с управлением по сети (часть 4) | https://habr.com/ru/articles/1120580/
 2026-12-15 19:21 | Надоело пропускать важные письма? — MailLens | https://habr.com/ru/articles/1120578/
 2026-12-15 19:20 | Отменил дорожающую подписку mail.ru | https://habr.com/ru/articles/1120564/
