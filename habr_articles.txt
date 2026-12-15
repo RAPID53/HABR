@@ -1,3 +1,5 @@
+2026-12-15 20:58 | Все еще Без лимитов и без привязки к ИИ-провайдеру: что выросло из Codex без лимитов | https://habr.com/ru/articles/1120604/
+2026-12-15 20:58 | Коробка переключения передач | https://habr.com/ru/articles/1119604/
 2026-12-15 20:27 | [Перевод] 512 КиБ оперативки, чип без документации и Claude. Как я запустил Rockbox на MP3-плеере за $9 | https://habr.com/ru/companies/otus/articles/1116058/
 2026-12-15 20:20 | Salaat Time Engine для Salaat Time 3.0 на C и ITL | https://habr.com/ru/articles/1120592/
 2026-12-15 19:53 | Две минуты музыки за 26 секунд на RTX 4090: как я выбирал движок для ACE Music V1 Flash в Ultimate Music Studio 6 | https://habr.com/ru/articles/1120568/
