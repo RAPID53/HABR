@@ -1,3 +1,9 @@
+2026-12-15 19:25 | KitRover: машинка с управлением по сети (часть 4) | https://habr.com/ru/articles/1120580/
+2026-12-15 19:21 | Надоело пропускать важные письма? — MailLens | https://habr.com/ru/articles/1120578/
+2026-12-15 19:20 | Отменил дорожающую подписку mail.ru | https://habr.com/ru/articles/1120564/
+2026-12-15 18:34 | Безопасный старт в agentic coding на Linux с существующим C++/Qt проектом | https://habr.com/ru/articles/1120546/
+2026-12-15 18:28 | Как я сделал клавиатуру для кода и терминала на Android | https://habr.com/ru/articles/1120542/
+2026-12-15 18:06 | ИИ ускоряет код – но ускоряет ли проект? Методика замера для заказной разработки | https://habr.com/ru/companies/amiga_ru/articles/1120534/
 2026-12-15 17:49 | В Anthropic одновременно работают 43 000 ИИ-агентов | https://habr.com/ru/companies/bothub/articles/1120530/
 2026-12-15 17:46 | Типология происхождения объектов‑значений в методологии DDD и её последствия для практики проектирования | https://habr.com/ru/articles/1120528/
 2026-12-15 17:45 | На Android‑планшете OnePlus Pad 2 Pro запустили macOS 27 без виртуальной машины | https://habr.com/ru/articles/1120526/
