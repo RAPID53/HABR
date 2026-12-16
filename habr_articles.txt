@@ -1,3 +1,22 @@
+2026-12-16 08:30 | Вёл мышь к SVG, а нажал «Пригласить»: разбираю выпадающее меню в Radix UI | https://habr.com/ru/articles/1120680/
+2026-12-16 08:28 | Цифровое «Поле чудес»: как устроен инвестскам. Часть вторая | https://habr.com/ru/companies/F6/articles/1120676/
+2026-12-16 08:23 | Amnesia — старое имя, новый RATВ | https://habr.com/ru/companies/pt/articles/1119130/
+2026-12-16 08:21 | Take‑Two потребовала от GitHub отключить 12 репозиториев с неофициальными портами GTA VI для ПК и связанные с ними форки | https://habr.com/ru/articles/1120672/
+2026-12-16 08:19 | Где вашей команде получить помощь с интеграцией на DATAREON Platform | https://habr.com/ru/companies/w_code/articles/1120670/
+2026-12-16 08:15 | Postman-коллекции как код: от генерации из OpenAPI до рефакторинга с ИИ | https://habr.com/ru/companies/ru_mts/articles/1117562/
+2026-12-16 08:14 | Управлять проектом или агентом? Как project manager настроил корпоративный ИИ под свои задачи | https://habr.com/ru/companies/alfa/articles/1120252/
+2026-12-16 08:12 | Павианы могут получать удовольствие от обучения совсем как люди | https://habr.com/ru/articles/1120554/
+2026-12-16 08:08 | Как выбрать агрегатор нейросетей в России: критерии проверки и сравнение на 16.12.2026 | https://habr.com/ru/articles/1120666/
+2026-12-16 08:07 | В Microsoft Word появилась функция «Определённые термины» | https://habr.com/ru/articles/1120654/
+2026-12-16 08:05 | Прошиваем ключ для домофона Arduino | https://habr.com/ru/companies/timeweb/articles/1114204/
+2026-12-16 08:00 | Почему S3 становится основой современных дата-платформ — разбор технологии и трендов | https://habr.com/ru/companies/selectel/articles/1120224/
+2026-12-16 08:00 | Алгоритм извлечения корня с вавилонской таблички YBC 7289 в современных процессорах | https://habr.com/ru/articles/1120536/
+2026-12-16 08:00 | Что пряталось за одним локом: ускоряем выпуск сертификатов в удостоверяющем центре (OpenSSL, КриптоПро, ViPNet) | https://habr.com/ru/companies/clearway/articles/1120290/
+2026-12-16 07:56 | Чему учить детей, если за них всё сделает AI? | https://habr.com/ru/articles/1120656/
+2026-12-16 07:48 | Roblox начала внедрять 5-секундные пропускаемые рекламные ролики в бесплатные мобильные игры | https://habr.com/ru/articles/1120660/
+2026-12-16 07:48 | Дал нейросети одну задачу на Python и Rust и сравнил баги | https://habr.com/ru/articles/1120658/
+2026-12-16 07:47 | В Google Antigravity обнаружили влияющий на срок службы SSD баг | https://habr.com/ru/articles/1120652/
+2026-12-16 07:36 | Как IBM стала «патентным крестным отцом» для Anthropic и ее Claude | https://habr.com/ru/companies/onlinepatent/articles/1120650/
 2026-12-16 07:32 | Как законотворцы убивают рынок облигаций | https://habr.com/ru/articles/1120614/
 2026-12-16 07:25 | Как я переносил Flutter-приложение на Аврору с помощью Hermes | https://habr.com/ru/companies/lentatech/articles/1118986/
 2026-12-16 07:22 | База знаний как внутренний продукт: чему управление знаниями может научиться у продуктовых команд | https://habr.com/ru/companies/teamly/articles/1120268/
