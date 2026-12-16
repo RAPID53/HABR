@@ -1,3 +1,28 @@
+2026-12-16 13:21 | Книга: «Векторные базы данных. Практическое руководство» | https://habr.com/ru/companies/piter/articles/1120834/
+2026-12-16 13:19 | Ожидание на блокировке в 1С есть, а в pg_locks пусто: разбор по технологическому журналу | https://habr.com/ru/articles/1120832/
+2026-12-16 13:17 | Поддержку классической версии Outlook продлили до 2035 года | https://habr.com/ru/articles/1120830/
+2026-12-16 13:08 | Как не утонуть в новостях об ИИ и сохранить контроль над его работой. Итоги True Tech Friends: New Year Edition | https://habr.com/ru/companies/ru_mts/articles/1120754/
+2026-12-16 13:02 | Без слепых зон: как мы централизовали защиту данных в корпорации на 185 офисов | https://habr.com/ru/companies/searchinform/articles/1120814/
+2026-12-16 13:01 | SSL в России: импортозамещение сертификатов, мифы и реальность | https://habr.com/ru/companies/ruvds/articles/1120080/
+2026-12-16 13:00 | Что у советских гиков было вместо Википедии: Журналы, часть 3 | https://habr.com/ru/companies/studyai/articles/1120090/
+2026-12-16 13:00 | В США значительно выросло число краж техники из грузовиков, которые перевозят ИИ‑серверы, чипы и майнинговые фермы | https://habr.com/ru/articles/1120824/
+2026-12-16 13:00 | Ищем хвостиков по фото: DS-инженер Авито о том, как создавался ХвостРадар | https://habr.com/ru/companies/avito/articles/1114182/
+2026-12-16 12:59 | Маркетинг заказной разработки — почему сильные команды сливают продажи | https://habr.com/ru/articles/1120822/
+2026-12-16 12:58 | ML &amp; Data Meetup RWB: итоги, записи докладов и фото | https://habr.com/ru/companies/rwb/articles/1119198/
+2026-12-16 12:55 | Пишем индикатор скорости LLM в системном трее Windows | https://habr.com/ru/articles/1120820/
+2026-12-16 12:47 | Mozilla представила скрипт для установки Firefox в любом дистрибутиве Linux | https://habr.com/ru/articles/1120812/
+2026-12-16 12:47 | Как мы нашли уязвимость нулевого дня в 389 Directory Server | https://habr.com/ru/companies/astralinux/articles/1120790/
+2026-12-16 12:37 | EvaTeam вместо Jira, Redmine и SharePoint: кейс ГК «Сэтл Групп» | https://habr.com/ru/companies/evateam/articles/1120810/
+2026-12-16 12:34 | Пять скилов для Claude Code, которые учат его писать Laravel как сеньор | https://habr.com/ru/articles/1120808/
+2026-12-16 12:33 | Лучшие нейросети для создания видео с голосом: Тест 7 ИИ с русской озвучкой | https://habr.com/ru/companies/studyai/articles/1120802/
+2026-12-16 12:33 | Лаборатория «Инфосистемы Джет» представила результаты независимого тестирования маршрутизаторов | https://habr.com/ru/companies/jetinfosystems/articles/1120806/
+2026-12-16 12:32 | Prompt Engineering vs QLoRA: учим LLM писать в стиле Т‑Банка на RTX 3060 | https://habr.com/ru/articles/1120804/
+2026-12-16 12:30 | Магистратура в 2027 году: что это, как устроена, сколько длится и как поступить | https://habr.com/ru/companies/yandex_praktikum/articles/1120344/
+2026-12-16 12:30 | В Steam появились персональные итоги года | https://habr.com/ru/articles/1120800/
+2026-12-16 12:28 | Современный CI/CD: собираем пайплайн от Git до production | https://habr.com/ru/companies/pvs-studio/articles/1120796/
+2026-12-16 12:28 | TLS-аутентификация OpenVPN с ключом Secure Enclave | https://habr.com/ru/companies/ringo_mdm/articles/1119038/
+2026-12-16 12:27 | Microsoft подтвердила баг высокой нагрузки на процессор в ПК без модуля TPM | https://habr.com/ru/articles/1120792/
+2026-12-16 12:16 | [Перевод] На планете, куда мы теоретически можем добраться, может найтись жизнь | https://habr.com/ru/articles/1120574/
 2026-12-16 12:09 | Минпромторг предложил ввести обязательную маркировку зарубежных товаров на маркетплейсах | https://habr.com/ru/articles/1120788/
 2026-12-16 12:07 | С сельских школ на Аляске берут по $80 тысяч и более в год за интернет для каждого ученика | https://habr.com/ru/articles/1120782/
 2026-12-16 12:07 | Проверка версии комплектации и отгрузка одним UPDATE в SQLite | https://habr.com/ru/articles/1120786/
