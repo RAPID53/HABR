@@ -1,3 +1,7 @@
+2026-12-16 22:09 | Подключение электросчётчика Энергомера CE308 по СПОДЭС к SCADA через OPC UA | https://habr.com/ru/articles/1121010/
+2026-12-16 22:03 | Kubernetes Time Machine: двенадцать лет Kubernetes в одной вкладке браузера | https://habr.com/ru/companies/aenix/articles/1121008/
+2026-12-16 21:49 | Как устроен OpenAI Skydive и почему будущее за рилтайм агентами | https://habr.com/ru/articles/1121004/
+2026-12-16 21:25 | ИИ-пузырь лопнул: итоги от Polymarket | https://habr.com/ru/companies/bothub/articles/1121002/
 2026-12-16 20:52 | [Перевод] Oracle24Shell. Что у меня в базе данных делает HTTP-сервер? | https://habr.com/ru/companies/spring_aio/articles/1120998/
 2026-12-16 20:42 | Markdown-first: архитектура веба в эпоху ИИ | https://habr.com/ru/articles/1120996/
 2026-12-16 19:53 | Электронные подписи и авторизация: а стоит ли оно того? | https://habr.com/ru/articles/1120988/
