@@ -1,3 +1,5 @@
+2026-12-16 22:18 | Как я в 15 лет с помощью DeepSeek собрал и запустил коммерческий сервис анализа отзывов с 2ГИС и Яндекс Карт | https://habr.com/ru/articles/1121014/
+2026-12-16 22:12 | Как найти компромисс при настройке сетки в DCA-стратегии | https://habr.com/ru/articles/1121012/
 2026-12-16 22:09 | Подключение электросчётчика Энергомера CE308 по СПОДЭС к SCADA через OPC UA | https://habr.com/ru/articles/1121010/
 2026-12-16 22:03 | Kubernetes Time Machine: двенадцать лет Kubernetes в одной вкладке браузера | https://habr.com/ru/companies/aenix/articles/1121008/
 2026-12-16 21:49 | Как устроен OpenAI Skydive и почему будущее за рилтайм агентами | https://habr.com/ru/articles/1121004/
