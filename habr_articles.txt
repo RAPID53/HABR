@@ -1,3 +1,9 @@
+2026-12-17 05:29 | Как списать деньги с клиента дважды: 10 ошибок в одном Laravel-джобе | https://habr.com/ru/articles/1121036/
+2026-12-17 05:06 | Конец математики какой мы ее знаем | https://habr.com/ru/articles/1120816/
+2026-12-17 05:05 | Как мы автоматизировали развертывание Kubernetes на виртуальных машинах | https://habr.com/ru/companies/dbraincloud/articles/1120880/
+2026-12-17 05:02 | Ускоряем real-time streaming вместе с ИИ: эволюция go2rtc | https://habr.com/ru/articles/1120992/
+2026-12-17 05:00 | Мои ИИ сетап: Antigravty + Codex + DSH Qwen4 36B on Basalt + Deepseek V4.1 Flash + Grok Bot | https://habr.com/ru/articles/1119216/
+2026-12-17 04:55 | Будущие ИИ-агенты не такие, какие вам кажутся | https://habr.com/ru/articles/1120990/
 2026-12-17 04:34 | Anna's Archive объявил о прекращении работы | https://habr.com/ru/articles/1121032/
 2026-12-17 04:32 | Быстрая загрузка миллионов документов в Manticore Search | https://habr.com/ru/articles/1119722/
 2026-12-17 04:00 | Я написал мини-курс для молодых ученых и собрал личный кабинет с доступом после оплаты, и это не GetCourse | https://habr.com/ru/articles/1120764/
