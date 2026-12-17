@@ -1,3 +1,17 @@
+2026-12-17 12:15 | Дайджест: новости за ноябрь и декабрь 2026 | https://habr.com/ru/companies/cloud_ru/articles/1121412/
+2026-12-17 12:13 | Нагрузочное тестирование без розовых очков: как проверить систему до того, как это сделают пользователи | https://habr.com/ru/companies/T1Holding/articles/1120428/
+2026-12-17 12:13 | Что будет, если использовать TypeScript не только для проверки типов, но и для ускорения кода в рантайме? | https://habr.com/ru/articles/1121434/
+2026-12-17 12:12 | Как найти объект в 1С по GUID и проверить ссылки перед удалением | https://habr.com/ru/companies/infostart/articles/1121432/
+2026-12-17 12:10 | Рой агентов с памятью 512K на одной RTX 4090 | https://habr.com/ru/articles/1121428/
+2026-12-17 12:07 | AI‑DNS 2.0 на Rust: один клик вместо ручного перебора DNS‑серверов | https://habr.com/ru/articles/1121424/
+2026-12-17 12:06 | Как мы дали ИИ-агенту наши автотесты — и он перестал кликать наугад | https://habr.com/ru/articles/1121418/
+2026-12-17 12:04 | Самое логичное и наиболее вероятно возможное объяснение парадокса Ферми | https://habr.com/ru/articles/1121420/
+2026-12-17 12:01 | Тестируем Nano Banana 3 | https://habr.com/ru/companies/studyai/articles/1120904/
+2026-12-17 11:58 | Правительство Великобритании снизит сбор на финансирование работы медиакорпорации BBC до £150 с домохозяйства | https://habr.com/ru/articles/1121416/
+2026-12-17 11:52 | Как собирать триаж на ОС Windows и анализировать артефакты | https://habr.com/ru/companies/securityvison/articles/1121410/
+2026-12-17 11:45 | Cozystack 1.8: свой etcd у каждого K8s-кластера, VPC на cozyplane, пароли без хранения, логи и метрики в консоли, SBOM | https://habr.com/ru/companies/aenix/articles/1120980/
+2026-12-17 11:41 | Гидравлика систем отопления. Гидрострелка. Часть 1 | https://habr.com/ru/articles/1120368/
+2026-12-17 10:43 | Как мы рефакторили CI/CD в Tarantool CDC | https://habr.com/ru/companies/vk/articles/1121348/
 2026-12-17 11:36 | Как я приручил Claude, ChatGPT и Codex на роутере SNR с помощью AmneziaWG и PBR | https://habr.com/ru/companies/nag/articles/1121354/
 2026-12-17 11:31 | Jeweler: как я за год собрал домашнего робота с манипулятором, который сам убирает вещи. Часть 1 | https://habr.com/ru/articles/1121406/
 2026-12-17 11:30 | Во что нам обойдётся 20-летие Apple iPhone | https://habr.com/ru/companies/ruvds/articles/1121398/
