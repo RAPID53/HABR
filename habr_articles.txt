@@ -1,3 +1,4 @@
+2026-12-18 22:43 | Данные без противоречий: HL7 через три больницы | https://habr.com/ru/articles/1122254/
 2026-12-18 20:12 | Sound-машина: многофункциональная модель вычислений | https://habr.com/ru/articles/1122236/
 2026-12-18 19:59 | Локальный инференс: sherpa-onnx для русской речи и LiteRT-LM против llama.cpp | https://habr.com/ru/companies/raft/articles/1122146/
 2026-12-18 19:38 | Перекидные часы на ESP32 | https://habr.com/ru/articles/1122220/
