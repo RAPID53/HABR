@@ -1,3 +1,7 @@
+2026-12-18 15:31 | «Антропоморфные фигуры» из Индии | https://habr.com/ru/articles/1122144/
+2026-12-18 15:27 | Как меняются требования к AI- и ML-инженерам и какой опыт стоит показать в резюме | https://habr.com/ru/articles/1122142/
+2026-12-18 15:10 | MODX 3.2.5: три проблемы обновления через UpgradeMODX | https://habr.com/ru/articles/1122132/
+2026-12-18 15:04 | Как сохранить контекст при работе с ИИ | https://habr.com/ru/companies/naumen/articles/1122128/
 2026-12-18 15:00 | Реклама MAX через Яндекс Директ: кому подходит и чего ждать от заявок | https://habr.com/ru/articles/1121932/
 2026-12-18 15:00 | От слотов в Figma до собственного плагина | https://habr.com/ru/companies/t2/articles/1121682/
 2026-12-18 14:52 | Как дать ИИ-агенту алерты и логи из Grafana | https://habr.com/ru/companies/koda/articles/1122122/
