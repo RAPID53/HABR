@@ -1,3 +1,6 @@
+2026-12-18 03:52 | Делаю игру на Roblox, захотелось безопасности и метрик кода. Готового не нашлось, пришлось написать своё | https://habr.com/ru/articles/1121720/
+2026-12-18 03:26 | Смеялся над волнами банов Claude. Пришлось писать патч для Antigravity CLI | https://habr.com/ru/articles/1121718/
+2026-12-18 03:16 | Релиз Memtest86+ v9.20 | https://habr.com/ru/articles/1121568/
 2026-12-18 02:33 | Промпт вместо профессии? Эффективность программистов в вайбкодинге | https://habr.com/ru/articles/1121714/
 2026-12-18 02:27 | Вышел Wireshark 5.0.1 | https://habr.com/ru/articles/1121426/
 2026-12-18 02:11 | Релиз Clonezilla Live 3.3.5-11 | https://habr.com/ru/articles/1121440/
