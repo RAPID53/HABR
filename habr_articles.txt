@@ -1,3 +1,21 @@
+2026-12-18 07:27 | Microsoft признала нарушение работы системы аутентификации в пакете Office | https://habr.com/ru/articles/1121760/
+2026-12-18 07:22 | От лошадиных седел до сумок Birkin: история модного дома Hermes | https://habr.com/ru/companies/onlinepatent/articles/1121758/
+2026-12-18 07:20 | Как JPEG хранит то, что вы уже удалили. Призраки цифровых фотографий | https://habr.com/ru/articles/1121670/
+2026-12-18 07:17 | В PHP исправили пять критических уязвимостей. Что делать владельцам сайтов на «1С-Битрикс» и коробочного Битрикс24 | https://habr.com/ru/articles/1121752/
+2026-12-18 07:16 | Инструменты разработчика интеграций: перенесли разработку и проверку обработчиков DATAREON в конфигуратор 1С | https://habr.com/ru/companies/w_code/articles/1121750/
+2026-12-18 07:11 | Агента нанять нельзя сэкономить | https://habr.com/ru/companies/ru_mts/articles/1113986/
+2026-12-18 07:11 | Stable-релиз VMmanager «Титан»: HA-кластер на двух узлах, встроенный DR и связанные клоны на блочных СХД | https://habr.com/ru/companies/ispsystem/articles/1121748/
+2026-12-18 07:09 | У DeepSeek и Kimi по 49 баллов. Это точно ничья? | https://habr.com/ru/articles/1121742/
+2026-12-18 07:05 | Вредные советы про S3 | https://habr.com/ru/companies/Linx/articles/1121548/
+2026-12-18 07:01 | Лабораторный откачной пост своими руками. Часть 3. Высокий вакуум | https://habr.com/ru/companies/ruvds/articles/1116858/
+2026-12-18 07:01 | Когда LLM общаются без слов: как работает Cache‑to‑Cache | https://habr.com/ru/companies/yandex/articles/1120336/
+2026-12-18 07:00 | Промпт по секундам: как управлять таймингом в Gemini Omni | https://habr.com/ru/articles/1120392/
+2026-12-18 06:41 | Как я проверял Selective Remote: три экрана, переподключение и Cloud | https://habr.com/ru/articles/1121684/
+2026-12-18 06:34 | Приглашаем на Open Demo: отказоустойчивая архитектура и новые возможности Basis Cloud Control | https://habr.com/ru/companies/basis/articles/1121738/
+2026-12-18 06:18 | Зимняя школа аналитики: митапы в декабре | https://habr.com/ru/companies/dalee_group/articles/1120176/
+2026-12-18 06:16 | Почему векторный поиск теряет документы после добавления фильтра: 5 причин | https://habr.com/ru/companies/otus/articles/1114344/
+2026-12-18 06:11 | Операционная система для корпоративного ИИ: разбираем архитектуру «Т1 Сайбокс» по модулям | https://habr.com/ru/companies/T1Holding/articles/1121430/
+2026-12-18 06:11 | Google Play обяжет разработчиков адаптировать игры под складные смартфоны | https://habr.com/ru/articles/1121734/
 2026-12-18 06:06 | Шаблоны JRXML без боли, часть 1: счётчики, аккумуляторы и returnValue из subDataset | https://habr.com/ru/companies/sberbank/articles/1121224/
 2026-12-18 05:36 | Meta* открыла код Origami Studio — собственного инструмента для создания прототипов приложений | https://habr.com/ru/articles/1121732/
 2026-12-18 05:14 | Выпуск текстового редактора GNU nano 9.4 | https://habr.com/ru/articles/1121630/
