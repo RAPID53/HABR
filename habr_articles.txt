@@ -1,3 +1,19 @@
+2026-12-18 14:01 | Почему дата‑центр не обошелся бы без теоремы отсчетов Котельникова | https://habr.com/ru/companies/hostkey/articles/1122080/
+2026-12-18 13:57 | День первый с Gemini Decision 2: память ИИ-агентов для 5 IDE быстрее в 1.77x, 0/40 -&gt; 40/40 и отказ от реранкера | https://habr.com/ru/articles/1122090/
+2026-12-18 13:56 | ИИ не убил разработку. Он ломает продажу часов – и агентствам пора это признать | https://habr.com/ru/companies/amiga_ru/articles/1122088/
+2026-12-18 13:50 | Путь одного сообщения через WhatsApp-бота на Node.js и Cloud API | https://habr.com/ru/articles/1122078/
+2026-12-18 13:49 | Модель уже знает на 45-м слое, что вы правы (ROC AUC 0,995), но всё равно спорит: разбираем Concession Aversion в LLM | https://habr.com/ru/articles/1122076/
+2026-12-18 13:49 | Как книжный шкаф забрал 59% ошибки в 3D-модели кабинета Николая II | https://habr.com/ru/articles/1122074/
+2026-12-18 13:47 | О суверенном ИИ | https://habr.com/ru/articles/1122072/
+2026-12-18 13:42 | Дружим ROS 2 Jazzy Jalisco с устаревшей камерой Orbbec Astra Pro | https://habr.com/ru/articles/1122070/
+2026-12-18 13:39 | На SSD кластера шло 2,5 ТБ записи в сутки: как я нашёл источники и снизил её втрое | https://habr.com/ru/articles/1122066/
+2026-12-18 13:32 | Автоматизация тестирования сетевого ПО: Python, pytest и Netmiko на виртуальных и железных стендах | https://habr.com/ru/companies/infowatch/articles/1121898/
+2026-12-18 13:32 | Как синтетические данные помогают в исследованиях лекарств | https://habr.com/ru/companies/astrazeneca/articles/1122026/
+2026-12-18 13:31 | Можно ли сэкономить 25% токенов на проектной документации и научить ИИ‑агента запоминать контекст между чатами | https://habr.com/ru/articles/1122060/
+2026-12-18 13:29 | Новый год в Apache Superset: снег, гирлянда и Санта одним файлом | https://habr.com/ru/articles/1122056/
+2026-12-18 13:27 | Linux-одиссея. Как Service Desk приручал пингвинов в мире Windows | https://habr.com/ru/companies/kaspersky/articles/1121882/
+2026-12-18 13:26 | DevOps и автотестирование в 1С: как встроить ИИ в процесс разработки | https://habr.com/ru/companies/infostart/articles/1122054/
+2026-12-18 13:25 | Рабочее место без границ: VDI и ВКС как единая система | https://habr.com/ru/companies/spacevm/articles/1122034/
 2026-12-18 13:22 | CI на двух домашних ПК: как задания перестали ждать раннер, а браузерные тесты пошли вдвое быстрее | https://habr.com/ru/articles/1122050/
 2026-12-18 13:19 | «ИИ обретёт сознание — но не случайно»: Сергей Марков о вайб-кодинге, агентах и Нобелевских открытиях | https://habr.com/ru/articles/1122048/
 2026-12-18 13:16 | SWCHECK. Как мы автоматизировали проверку коммутации ПАК | https://habr.com/ru/companies/rubytech/articles/1121544/
