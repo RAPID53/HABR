@@ -1,3 +1,8 @@
+2026-12-19 05:25 | Бывшие разработчики VirtualBox рассматривают возможность создания форка, чтобы сохранить проект после ухода от Oracle | https://habr.com/ru/articles/1122278/
+2026-12-19 05:07 | RTC на STM32: устройство, пожирающее время, и его укрощение. Продолжение. (Часть 4) | https://habr.com/ru/articles/1122274/
+2026-12-19 05:04 | Рейдерский захват цифровой среды обитания | https://habr.com/ru/articles/1122272/
+2026-12-19 05:00 | Что может локальный Qwen4 35B Oblitirated | https://habr.com/ru/articles/1122040/
+2026-12-19 05:00 | Дело о технике безопасности | https://habr.com/ru/articles/1121436/
 2026-12-19 04:28 | Вышел дистрибутив CAINE 15.0 (Computer Aided INvestigative Environment) для проведения криманализа данных на ПК | https://habr.com/ru/articles/1121836/
 2026-12-19 04:25 | Релиз Cjam 2.8.0.0 — легковесного Freeware редактора MP3 для ПК на ОС Windows | https://habr.com/ru/articles/1121300/
 2026-12-19 04:00 | Unleashed Pascal: позволяет перенести старый проект на современный диалект | https://habr.com/ru/articles/1122170/
