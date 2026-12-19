@@ -1,3 +1,8 @@
+2026-12-19 21:45 | Ruach Studio 2.2.0 и YuE2-RS-FTW-4.6B v2 — углубление модели и новый декодер | https://habr.com/ru/articles/1122508/
+2026-12-19 21:40 | Лицевой счёт замазал дважды. Откуда сканер взял все восемь цифр? | https://habr.com/ru/articles/1122506/
+2026-12-19 21:36 | RDBPulse 0.3.0 — умные устройства под контролем, группировка проверок и Microsoft SQL Server | https://habr.com/ru/articles/1122502/
+2026-12-19 21:25 | Однобитный ЦАП из SPI-трансивера на STM32 | https://habr.com/ru/articles/1122492/
+2026-12-19 21:17 | Что же там с биткоином: атакуем Taproot-ключи с нуля | https://habr.com/ru/articles/1122500/
 2026-12-19 20:57 | Почему в real‑time face swap лицо «плавает» и как я это чинил | https://habr.com/ru/articles/1122494/
 2026-12-19 20:49 | Работа в эру ИИ? Please… | https://habr.com/ru/articles/1122380/
 2026-12-19 20:18 | Эталон один, вариантов много | https://habr.com/ru/articles/1122484/
