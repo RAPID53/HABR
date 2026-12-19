@@ -1,3 +1,5 @@
+2026-12-19 04:28 | Вышел дистрибутив CAINE 15.0 (Computer Aided INvestigative Environment) для проведения криманализа данных на ПК | https://habr.com/ru/articles/1121836/
+2026-12-19 04:25 | Релиз Cjam 2.8.0.0 — легковесного Freeware редактора MP3 для ПК на ОС Windows | https://habr.com/ru/articles/1121300/
 2026-12-19 04:00 | Unleashed Pascal: позволяет перенести старый проект на современный диалект | https://habr.com/ru/articles/1122170/
 2026-12-19 01:47 | Хаос в «железной» логике | https://habr.com/ru/articles/1121482/
 2026-12-18 23:39 | Обучаем с нуля русскоязычную T2I модель генерации изображений 0.4B (Sana-DiT + DC-AE) без предобученных весов — Часть 1 | https://habr.com/ru/articles/1121674/
