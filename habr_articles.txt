@@ -1,3 +1,9 @@
+2026-12-20 14:21 | Из Docker Compose в Proxmox VE через OCI. Как при переносе сайта получить заглушку и HTTP 200 | https://habr.com/ru/articles/1122664/
+2026-12-20 13:56 | Claude Code и Claude Desktop на своих моделях: что приходится переводить между API Anthropic, OpenAI и Gemini | https://habr.com/ru/articles/1122660/
+2026-12-20 13:53 | Один GoRouter на два клиента. Как мы разделили навигацию во Flutter | https://habr.com/ru/articles/1122658/
+2026-12-20 13:52 | Как я внедрял Claude Code в двух дизайн-отделах | https://habr.com/ru/articles/1122656/
+2026-12-20 13:46 | Kovax MCP: как я встроил браузерный движок Servo в MCP‑сервер для ИИ‑агентов | https://habr.com/ru/articles/1122654/
+2026-12-20 13:40 | Почему удаление локальной LLM освобождает 0 байт: строю граф blob-ов и NTFS hardlink в утилите на 0.99 MiB | https://habr.com/ru/articles/1122618/
 2026-12-20 13:19 | Открытые API в банкинге старше, чем вы думаете: полвека истории от олдскульных терминалов до интеграции с Госуслугами | https://habr.com/ru/companies/mkb/articles/1122648/
 2026-12-20 13:01 | Забытый конкурент Spectrum: история компьютера Camputers Lynx | https://habr.com/ru/companies/ruvds/articles/1119866/
 2026-12-20 13:00 | Последний гений горэлектротранса | https://habr.com/ru/articles/1122544/
