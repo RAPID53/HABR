@@ -1,3 +1,5 @@
+2026-12-20 14:54 | От Agile до ИИ. Сколько профессий теперь входит в зарплату разработчика? | https://habr.com/ru/articles/1122670/
+2026-12-20 14:33 | Веб-фреймворк и AI-харнесс на C++26 | https://habr.com/ru/articles/1122666/
 2026-12-20 14:21 | Из Docker Compose в Proxmox VE через OCI. Как при переносе сайта получить заглушку и HTTP 200 | https://habr.com/ru/articles/1122664/
 2026-12-20 13:56 | Claude Code и Claude Desktop на своих моделях: что приходится переводить между API Anthropic, OpenAI и Gemini | https://habr.com/ru/articles/1122660/
 2026-12-20 13:53 | Один GoRouter на два клиента. Как мы разделили навигацию во Flutter | https://habr.com/ru/articles/1122658/
