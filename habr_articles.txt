@@ -1,3 +1,4 @@
+2026-12-21 22:40 | Как я всю ночь читерил в онлайн шахматы :) | https://habr.com/ru/articles/1123330/
 2026-12-21 21:53 | Как проектор показывает чёрный на белом экране и при чём тут потолок? | https://habr.com/ru/companies/hisense_tv/articles/1123320/
 2026-12-21 21:23 | Реверс-инжиниринг китайского canbox, или как достать загрузчик, не снимая RDP1 | https://habr.com/ru/articles/1123318/
 2026-12-21 21:19 | Tesla V100 overclock | https://habr.com/ru/articles/1123308/
