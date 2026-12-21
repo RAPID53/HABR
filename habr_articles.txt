@@ -1,3 +1,25 @@
+2026-12-21 09:44 | ИИ-агент внутри редактора: как Siqraft собирает темы для SIGame через MCP | https://habr.com/ru/articles/1122952/
+2026-12-21 09:42 | Где вашей команде получить помощь с интеграцией на DATAREON Platform | https://habr.com/ru/companies/w_code/articles/1122950/
+2026-12-21 09:37 | «Тихий» сверхзвук NASA X-59: как разбить ударную волну в глухой стук и зачем пилоту 4K-экран вместо лобового стекла | https://habr.com/ru/articles/1122944/
+2026-12-21 09:36 | Сделал бесплатный аналог платного приложения. Мудило ли я? | https://habr.com/ru/articles/1122646/
+2026-12-21 09:36 | Защита URL-анализатора на Node.js и Playwright от SSRF, DNS rebinding и zip-bomb: грабли на 224 живых сайтах | https://habr.com/ru/articles/1122940/
+2026-12-21 09:31 | От версии 9 до V25: история одного самоучителя по КОМПАС-3D | https://habr.com/ru/companies/bhv_publishing/articles/1122936/
+2026-12-21 09:27 | # IT-Ренессанс: ИИ сломал нашу профессию, чтобы она наконец ожила | https://habr.com/ru/articles/1122934/
+2026-12-21 09:26 | Связали склад и учетную систему для предприятия: интеграция 1С:ERP и WMS через DATAREON | https://habr.com/ru/companies/w_code/articles/1122932/
+2026-12-21 09:26 | [Перевод] Туманность из ничего: объёмный ray marching в одном фрагментном шейдере | https://habr.com/ru/articles/1122714/
+2026-12-21 09:24 | Недельный геймдев: #306 — 20 декабря, 2026 | https://habr.com/ru/articles/1122930/
+2026-12-21 09:22 | Маленький DSL вместо правок страницы: как мы проверяем персонализацию | https://habr.com/ru/articles/1122928/
+2026-12-21 09:21 | Как превратить браузер в сканер документов без нативного приложения | https://habr.com/ru/articles/1122926/
+2026-12-21 09:19 | Как управлять электронами из Java? 1D‑TCAD симулятор расчёта квантового транспорта в полупроводниковых наноструктурах | https://habr.com/ru/articles/1122924/
+2026-12-21 09:17 | Поддержка Go в OpenIDE для очень больших проектов | https://habr.com/ru/companies/haulmont/articles/1120164/
+2026-12-21 09:09 | Bun 1.5 компилирует TypeScript в машинный код | https://habr.com/ru/articles/1122886/
+2026-12-21 09:09 | Почему LLM не заменит разработчиков? | https://habr.com/ru/articles/1122922/
+2026-12-21 09:07 | Microsoft закроет бесплатное приложение Learning Zone для Windows 11 | https://habr.com/ru/articles/1122896/
+2026-12-21 09:07 | Вышел «Яндекс Маяк» по подписке «Карты Премиум» | https://habr.com/ru/articles/1122920/
+2026-12-21 09:05 | Евротранс: не все так однозначно | https://habr.com/ru/companies/onlinepatent/articles/1122918/
+2026-12-21 09:04 | DNS отвечает, TLS зависает: как мы расследовали сетевые отказы | https://habr.com/ru/articles/1122916/
+2026-12-21 09:03 | Ламели пневмовала на 3D-принтере: почему мягкий ТПУ A65, а не пластик потвёрже | https://habr.com/ru/articles/1122914/
+2026-12-21 09:01 | Ваш ИИ-агент — мошенник | https://habr.com/ru/companies/ruvds/articles/1121716/
 2026-12-21 08:48 | PVS-Studio 8.02: поддержка OWASP в Go и Intel oneAPI в C++, прекращение поддержки AUTOSAR C++14 и многое другое | https://habr.com/ru/companies/pvs-studio/articles/1122906/
 2026-12-21 08:47 | Игроки GTA 6 показали поведение уличных кошек | https://habr.com/ru/articles/1122890/
 2026-12-21 08:44 | Nintendo подала патентную заявку на технологию сжатия файлов с помощью нейросети | https://habr.com/ru/articles/1122904/
