@@ -1,3 +1,13 @@
+2026-12-22 16:16 | pgrep нашёл процесс, которого нет: три аварии ИИ-агентов, которые объясняет модель процессов Unix | https://habr.com/ru/articles/1123728/
+2026-12-22 16:14 | [Перевод] NES чуть не стала лотерейным терминалом: я воссоздал демо 1991 года по обрывкам в двух ПЗУ | https://habr.com/ru/articles/1123724/
+2026-12-22 16:12 | ИИ написал 380 функций для PostgreSQL. Гонки нашлись в двух, а списания всё равно пропадали | https://habr.com/ru/articles/1123726/
+2026-12-22 16:03 | Как движение на 0,8 превращалось в скачок на 12,5 в игре на Canvas | https://habr.com/ru/articles/1123716/
+2026-12-22 16:03 | Представлен проект Open UI — каталог из лучших UI‑решений для дизайнеров и ИИ-агентов | https://habr.com/ru/articles/1123720/
+2026-12-22 16:02 | OpenAI выпустила GPT-6.2 Cyber. В тестах на взлом Chrome она обошла Gemini Titanium | https://habr.com/ru/companies/selectel/articles/1123594/
+2026-12-22 16:02 | «Железная» замена KeePass, или почему «аппаратное» не всегда значит надежное | https://habr.com/ru/companies/bastion/articles/1121930/
+2026-12-22 16:00 | Чем заменить CloudLinux на shared-хостинге с ISPmanager: лимиты, песочница и настройка Ubuntu | https://habr.com/ru/articles/1123718/
+2026-12-22 15:45 | Macaroon. Что такое и с чем едят? | https://habr.com/ru/articles/1115432/
+2026-12-22 15:28 | Зачем вам делать свой велосипед | https://habr.com/ru/companies/cloud_ru/articles/1116742/
 2026-12-22 15:19 | Зачем я дал npm install доступ к нашему registry | https://habr.com/ru/articles/1123328/
 2026-12-22 15:03 | Исследуем методы атак и защиты предиктивных моделей ИИ: как обнаружить искажения на изображениях | https://habr.com/ru/companies/vk/articles/1123686/
 2026-12-22 15:01 | Разработка браузерной игры «Кольца в воде» на чистом JavaScript | https://habr.com/ru/companies/ruvds/articles/1121518/
