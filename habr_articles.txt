@@ -1,3 +1,9 @@
+2026-12-23 06:09 | Глубокий поиск. Практическое руководство по DeepSeek | https://habr.com/ru/companies/bhv_publishing/articles/1123936/
+2026-12-23 06:07 | Эффективность виртуальных потоков в экосистемах Spring Boot и Quarkus: экспериментальное сравнение | https://habr.com/ru/companies/sberbank/articles/1123934/
+2026-12-23 06:03 | Claude: Что делать когда забанили, но ОЧЕНЬ хочется? | https://habr.com/ru/articles/1123880/
+2026-12-23 06:00 | Право запускать свой код: как SaaS-подписка становится архитектурной зависимостью | https://habr.com/ru/companies/codesrc_it/articles/1123386/
+2026-12-23 05:36 | MCP для Яндекса: почему одного OAuth мало | https://habr.com/ru/articles/1122766/
+2026-12-23 05:25 | «Сделайте как раньше»: как обосновать отказ от дорогих доработок в 1С:ERP | https://habr.com/ru/companies/otus/articles/1120850/
 2026-12-23 05:20 | Свет как альтернатива GPU для ИИ | https://habr.com/ru/articles/1123926/
 2026-12-23 05:20 | Как мы защитили дизайн банкомата для наших клиентов | https://habr.com/ru/companies/onlinepatent/articles/1123928/
 2026-12-23 05:16 | ИИ написал «идеальный» async-сервис на Python и SQLite, но лёг на 4,2 RPS: разбираем 4 фундаментальных фикса до 552 RPS | https://habr.com/ru/articles/1123606/
