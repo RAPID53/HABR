@@ -1,3 +1,14 @@
+2026-12-23 07:23 | Карта знаний компании: как найти специалиста, который уже работает у вас | https://habr.com/ru/companies/teamly/articles/1123516/
+2026-12-23 07:20 | Micro представила компактный электромобиль Microverdi, который превращается в пикап и багги | https://habr.com/ru/articles/1123954/
+2026-12-23 07:15 | EasyP, часть 1. Генерация Go-кода без protoc и проверка обратной совместимости Protobuf-контрактов | https://habr.com/ru/articles/1123340/
+2026-12-23 07:03 | Рецензия на книгу «Трансформеры в действии»: от механизма внимания до QLoRA и защиты языковых моделей | https://habr.com/ru/companies/ssp-soft/articles/1115470/
+2026-12-23 07:01 | Харденинг VPS: топ-10 штатных утилит и инструментов с GitHub | https://habr.com/ru/companies/ruvds/articles/1122760/
+2026-12-23 07:00 | [Перевод] Как я ускорил Sequence.reversed() в Swift и зачем понадобилось условие count &gt; 1 | https://habr.com/ru/articles/1122626/
+2026-12-23 06:41 | Замерил Code Mode: в Claude Code денег не сэкономил, а в Codex он не выключается флагом | https://habr.com/ru/articles/1123946/
+2026-12-23 06:31 | Вышло обновление инструмента мониторинга HWiNFO 8.70 | https://habr.com/ru/articles/1123708/
+2026-12-23 06:30 | 11.2 МБ вместо Transmission и Jellyfin: как я пересобрал архитектуру домашнего медиасервера | https://habr.com/ru/articles/1123828/
+2026-12-23 06:15 | Пример уязвимости orjson молчит на 126 релизах из 151, но на версии 3.9.3 я подменил ключ своей парой | https://habr.com/ru/articles/1123942/
+2026-12-23 06:12 | Harness для ИИ-агентов: как собрать рабочий контур для прода по итогам HighLoad++ 2026 | https://habr.com/ru/articles/1123940/
 2026-12-23 06:09 | Глубокий поиск. Практическое руководство по DeepSeek | https://habr.com/ru/companies/bhv_publishing/articles/1123936/
 2026-12-23 06:07 | Эффективность виртуальных потоков в экосистемах Spring Boot и Quarkus: экспериментальное сравнение | https://habr.com/ru/companies/sberbank/articles/1123934/
 2026-12-23 06:03 | Claude: Что делать когда забанили, но ОЧЕНЬ хочется? | https://habr.com/ru/articles/1123880/
