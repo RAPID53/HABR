@@ -1,3 +1,7 @@
+2026-12-24 02:30 | Мне постоянно нужно все обновлять. Одна программа вместо winget, brew, apt и GitHub | https://habr.com/ru/articles/1124470/
+2026-12-24 02:16 | Релиз SparkyLinux 8.5 | https://habr.com/ru/articles/1123966/
+2026-12-24 02:15 | За что и кого банили в 2026 году: белые списки, паспорт, возраст и подсеть хостинга | https://habr.com/ru/articles/1123454/
+2026-12-24 02:09 | Выпуск открытого проекта Fan Control V290 | https://habr.com/ru/articles/1124134/
 2026-12-24 01:19 | StarCraft II и WannaCry | https://habr.com/ru/articles/1124466/
 2026-12-24 01:09 | Открытые модели для скрытия персональных данных: что разрешает лицензия и почему каждая выигрывает на своём тесте | https://habr.com/ru/articles/1124464/
 2026-12-23 23:19 | TriarbTrader | https://habr.com/ru/articles/1124460/
