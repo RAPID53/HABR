@@ -1,3 +1,5 @@
+2026-12-24 03:32 | Как мы перенесли 3D-сегментацию нижнечелюстного канала на iPhone без ML-команды | https://habr.com/ru/companies/simbirsoft/articles/1123896/
+2026-12-24 03:20 | Microsoft представила второй выпуск открытого проекта Litebox — безопасной ОС в форме библиотеки (Library OS) | https://habr.com/ru/articles/1124032/
 2026-12-24 02:30 | Мне постоянно нужно все обновлять. Одна программа вместо winget, brew, apt и GitHub | https://habr.com/ru/articles/1124470/
 2026-12-24 02:16 | Релиз SparkyLinux 8.5 | https://habr.com/ru/articles/1123966/
 2026-12-24 02:15 | За что и кого банили в 2026 году: белые списки, паспорт, возраст и подсеть хостинга | https://habr.com/ru/articles/1123454/
