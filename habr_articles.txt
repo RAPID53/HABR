@@ -1,3 +1,7 @@
+2026-12-24 05:21 | MQTT Control RS: управляем гирляндой по уму | https://habr.com/ru/articles/1122708/
+2026-12-24 05:12 | Конспекты по программированию: как вести так, чтобы не забывать | https://habr.com/ru/articles/1124476/
+2026-12-24 05:00 | Jeweler: как я за год собрал домашнего робота с манипулятором, который сам убирает вещи. Часть 3 | https://habr.com/ru/articles/1124462/
+2026-12-24 04:41 | Вышло обновление дистрибутива MX Linux 25.4 (Infinity) на базе Debian 13.8 и Linux 7.3 | https://habr.com/ru/articles/1123952/
 2026-12-24 04:00 | Почему два воркера в PostgreSQL получают одну задачу через UPDATE RETURNING | https://habr.com/ru/articles/1123192/
 2026-12-24 03:32 | Как мы перенесли 3D-сегментацию нижнечелюстного канала на iPhone без ML-команды | https://habr.com/ru/companies/simbirsoft/articles/1123896/
 2026-12-24 03:20 | Microsoft представила второй выпуск открытого проекта Litebox — безопасной ОС в форме библиотеки (Library OS) | https://habr.com/ru/articles/1124032/
