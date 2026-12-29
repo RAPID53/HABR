@@ -1,3 +1,14 @@
+2026-12-29 23:21 | Скрытые гибридные консоли. От карты памяти Dreamcast до Nintendo Switch | https://habr.com/ru/articles/1126856/
+2026-12-29 23:06 | Металл против архитектуры — как я с DeepSeek починил компиляцию DOSBox 0.63 для Visual C++ 6.0 и понял, что это тупик | https://habr.com/ru/articles/1126854/
+2026-12-29 21:55 | TrustLang — безопасный C++ без переписывания проекта | https://habr.com/ru/articles/1126846/
+2026-12-29 21:33 | Идеальная SCADA: что изменилось за 10 лет? | https://habr.com/ru/articles/1126844/
+2026-12-29 20:47 | Качественный сдвиг: как прошёл этап «Комплексирование» конкурса «Экспедиция. Data Science» | https://habr.com/ru/articles/1126836/
+2026-12-29 20:39 | Ужасы цифровой обработки сигналов (квазиматематические опусы) | https://habr.com/ru/articles/1126822/
+2026-12-29 20:10 | Обновления Tatarnetes, Kyvernetria, Mansplainetes и Misogynetes: скачки деплойментов и письма на глиняных табличках | https://habr.com/ru/articles/1126832/
+2026-12-29 20:07 | Насколько Astra 6.3 дороже Sol 6.2 по подписке? | https://habr.com/ru/articles/1126830/
+2026-12-29 20:03 | Внимание: в.NET 11 (decimal) 1.23 уже не равно 1.23, и Math.Round округляет иначе | https://habr.com/ru/articles/1126828/
+2026-12-29 19:39 | Автономный AI‑комбайн без платных API: две AMD MI50, бот‑архитектор и гибридный стек в проде (Часть 3) | https://habr.com/ru/articles/1126820/
+2026-12-29 18:59 | DBML Diagram 3: сравниваем DBML с PostgreSQL и готовим частичную миграцию в IntelliJ IDEA | https://habr.com/ru/articles/1126818/
 2026-12-29 18:26 | Databasus в 2026-м: физические бэкапы PostgreSQL, независимость от 1-го ЦОДа и open source без PRов из-за вайбкодеров | https://habr.com/ru/articles/1126758/
 2026-12-29 18:17 | 1090 МГц, PPM и код Гиллама: декодируем сигналы самолётов ADS-B на чистом Python | https://habr.com/ru/articles/1126786/
 2026-12-29 18:13 | Как из рогатки на Canvas выросла 3D‑игра с кооперативом | https://habr.com/ru/articles/1126810/
